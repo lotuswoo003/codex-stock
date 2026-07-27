@@ -1,0 +1,7 @@
+provider,as_of,metric,2025A,2026E,2027E,2028E,units,notes
+company,2026-07-14,parent_net_profit,176.525,160-190,,,CNY_m,2026E column is 2026H1 preannouncement not full year
+Guojin Securities,2026-07-14,revenue,698,1769,2323,3013,CNY_m,public research report
+Guojin Securities,2026-07-14,parent_net_profit,177,530,770,1095,CNY_m,public research report
+Guojin Securities,2026-07-14,gross_margin,52.2,56.4,59.3,62.3,percent,public research report
+Guojin Securities,2026-07-14,net_margin,25.3,30.0,33.1,36.4,percent,public research report
+Eastmoney 3-institution consensus,2026-07-26,eps,2.0290,5.9847,9.6220,14.4573,CNY_per_share,provider aggregate; current 87m share basis for forecasts

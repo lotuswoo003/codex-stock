@@ -1,0 +1,16 @@
+000836: 'NoneType' object is not subscriptable
+000851: 'NoneType' object is not subscriptable
+002089: 'NoneType' object is not subscriptable
+002288: 'NoneType' object is not subscriptable
+002502: 'NoneType' object is not subscriptable
+002618: 'NoneType' object is not subscriptable
+300312: 'NoneType' object is not subscriptable
+600260: 'NoneType' object is not subscriptable
+600311: 'NoneType' object is not subscriptable
+600355: no valuation observation close to cutoff
+600432: 'NoneType' object is not subscriptable
+600462: 'NoneType' object is not subscriptable
+600614: 'NoneType' object is not subscriptable
+600687: 'NoneType' object is not subscriptable
+601028: 'NoneType' object is not subscriptable
+603092: no valuation observation close to cutoff

@@ -1,0 +1,4 @@
+as_of,product,region,current_cny_per_tonne,three_month_average_cny_per_tonne,three_month_high_cny_per_tonne,three_month_low_cny_per_tonne,basis,source
+2026-07-26,propylene_oxide,Shandong,9800.00,9069.60,10900.00,7583.33,public benchmark price; tax freight specification and company settlement bridge unavailable,SunSirs 100ppi
+2026-07-26,propylene,unspecified,8377.67,8597.37,9824.33,6851.00,public benchmark price; not company procurement cost,SunSirs 100ppi
+2026-07-26,benzene,Shandong,8403.33,7771.50,8666.67,6703.33,public benchmark price; cumene price unavailable and benzene is only a directional proxy,SunSirs 100ppi

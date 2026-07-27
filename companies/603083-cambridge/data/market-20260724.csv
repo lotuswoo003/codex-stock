@@ -1,0 +1,5 @@
+listing,code,price_date,price,price_currency,shares_m,hkd_cny,market_value_cny_m,source,limitation
+A,603083.SH,2026-07-24,166.80,CNY,275.588373,1.00000,45968.140616,Eastmoney quote API,A股价格只能乘A股股数
+H,06166.HK,2026-07-24,84.20,HKD,92.662000,0.86351,6737.226257,Eastmoney quote API and Frankfurter ECB FX,H股价格按当日参考汇率折算
+combined,A+H,2026-07-24,,,368.250373,,52705.366873,researcher calculation,实际合计市值为两类股份市值之和
+

@@ -1,0 +1,22 @@
+{
+  "security_code": "603612.SH",
+  "security_name": "索通发展",
+  "trade_time": "2026-07-24 16:11:39 +08:00",
+  "close_cny": 15.64,
+  "open_cny": 15.94,
+  "high_cny": 16.29,
+  "low_cny": 15.64,
+  "previous_close_cny": 16.17,
+  "change_pct": -3.28,
+  "volume_shares": 11752100,
+  "turnover_cny": 187102074.0,
+  "market_cap_cny": 7790353738.76,
+  "float_market_cap_cny": 7790353738.76,
+  "provider_pe": 9.44,
+  "provider_pb": 1.33,
+  "turnover_rate_pct": 2.36,
+  "source": "Eastmoney push2 quote API",
+  "retrieved_at": "2026-07-26 Asia/Shanghai",
+  "note": "Provider PE is retained for traceability but is not used as the research valuation."
+}
+

@@ -1,0 +1,5 @@
+scenario,gold_h2_t,copper_h2_10k_t,lce_h2_10k_t,gold_2026_full_t,copper_2026_full_10k_t,lce_2026_full_10k_t,gold_proxy_h2_usd_oz,copper_proxy_h2_usd_lb,h1_parent_np_bn,h2_h1_profit_ratio,h2_parent_np_bn,fy2026_parent_np_bn,gold_2027_t,copper_2027_10k_t,lce_2027_10k_t,gold_proxy_2027_usd_oz,copper_proxy_2027_usd_lb,normalized_2027_parent_np_bn,confidence,formula
+stress,44.0,50.6,3.7,91.0,104.0,8.0,3000,4.2,39.1,0.614,24.0,63.1,95,110,10,3000,4.2,55,low,"H2 NP = H1 disclosed NP x scenario multiplier"
+downside,48.0,54.6,4.7,95.0,108.0,9.0,3500,5.0,39.1,0.793,31.0,70.1,105,120,14,3500,5.0,70,medium_low,"H2 NP = H1 disclosed NP x scenario multiplier"
+base,55.0,61.6,6.2,102.0,115.0,10.5,4200,6.0,39.1,1.074,42.0,81.1,118,135,19,4200,6.0,90,medium_low,"H2 NP = H1 disclosed NP x scenario multiplier"
+strong,58.0,66.6,7.7,105.0,120.0,12.0,4700,6.6,39.1,1.253,49.0,88.1,125,145,24,4700,6.8,105,low,"H2 NP = H1 disclosed NP x scenario multiplier"

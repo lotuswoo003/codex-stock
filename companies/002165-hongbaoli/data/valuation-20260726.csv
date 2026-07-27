@@ -1,0 +1,37 @@
+metric,value,unit,formula_or_note,status
+price,6.37,CNY/share,2026-07-24 close,reported
+shares,735269837,shares,2026Q1 and quote,reported
+market_cap,4683668861.69,CNY,price x shares,reported
+parent_equity_2026Q1,1999424662.35,CNY,2026Q1 parent equity,reported
+recalculated_pb,2.342508,x,market_cap / parent_equity,calculated
+gross_interest_debt_2026Q1,3166431277.90,CNY,short debt + current maturities + long debt + lease liability,calculated
+cash_2026Q1,1030698817.15,CNY,monetary funds,reported
+trading_financial_assets_2026Q1,423606575.38,CNY,wealth-management assets; liquidity not independently verified,reported
+net_debt_before_restrictions,1712125885.37,CNY,gross debt - cash - trading financial assets,calculated
+restricted_cash_2025A,249920607.68,CNY,latest audited figure; Q1 amount missing,reported
+adjusted_net_debt_proxy,1962046493.05,CNY,net debt before restrictions + 2025 restricted cash,proxy
+enterprise_value_proxy,6645715354.74,CNY,market cap + adjusted net debt proxy,proxy
+ebitda_2025A_proxy,181100195.83,CNY,pretax profit + interest expense + depreciation and amortization,proxy
+ev_to_ebitda_2025A,36.696,x,enterprise value proxy / EBITDA proxy,calculated
+operating_cash_flow_2025A,181789177.91,CNY,statutory cash flow,reported
+cash_capex_2025A,101738784.91,CNY,purchases of fixed/intangible/long-term assets,reported
+free_cash_flow_2025A_proxy,80050393.00,CNY,operating cash flow - cash capex,proxy
+price_to_fcf_2025A_proxy,58.509,x,market cap / FCF proxy,calculated
+implied_profit_at_15x_pe,312244590.78,CNY,market cap / 15,reverse_valuation
+implied_profit_at_18x_pe,260203825.65,CNY,market cap / 18,reverse_valuation
+implied_profit_at_20x_pe,234183443.08,CNY,market cap / 20,reverse_valuation
+implied_profit_at_25x_pe,187346754.47,CNY,market cap / 25,reverse_valuation
+downside_2027_normalized_profit,15500000,CNY,authorized operating scenario,authorized_estimate
+downside_pb_value_per_share,2.121670,CNY/share,2027 book 1.95bn x 0.80 / shares,calculated
+downside_rounded_value,2.20,CNY/share,rounded downside scenario,decision_output
+base_2027_normalized_profit,150000000,CNY,authorized operating scenario,authorized_estimate
+base_pe_value_per_share,3.468115,CNY/share,150m x 17 / shares,calculated
+base_pb_value_per_share,3.570118,CNY/share,2027 book 2.10bn x 1.25 / shares,calculated
+base_target_price,3.50,CNY/share,PE and PB cross-check rounded,decision_output
+reasonable_range_low,3.00,CNY/share,model uncertainty around base,decision_output
+reasonable_range_high,4.20,CNY/share,model uncertainty around base,decision_output
+strong_2027_normalized_profit,255500000,CNY,authorized operating scenario,authorized_estimate
+strong_pe_value_per_share,6.254847,CNY/share,255.5m x 18 / shares,calculated
+strong_pb_value_per_share,5.086568,CNY/share,2027 book 2.20bn x 1.70 / shares,calculated
+strong_fundamental_value,5.80,CNY/share,60% PE and 40% PB rounded,decision_output
+target_return_before_dividend,-45.0549,percent,3.50 / 6.37 - 1,calculated

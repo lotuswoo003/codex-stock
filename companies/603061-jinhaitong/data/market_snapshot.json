@@ -1,0 +1,19 @@
+{
+  "security_code": "603061.SH",
+  "security_name": "金海通",
+  "retrieved_at": "2026-07-26 Asia/Shanghai",
+  "price_date": "2026-07-24",
+  "close_cny": 294.60,
+  "previous_close_cny": 298.56,
+  "day_high_cny": 308.50,
+  "day_low_cny": 286.03,
+  "day_volume_shares": 3626200,
+  "day_turnover_cny": 1078197309,
+  "post_distribution_shares": 87000000,
+  "recalculated_market_cap_cny": 25630200000,
+  "vendor_market_cap_cny": 25630200000,
+  "recent_peak_intraday_cny": 550.00,
+  "recent_peak_date": "2026-07-01",
+  "source": "Eastmoney push2 quote and push2his kline APIs",
+  "limitations": "Vendor valuation ratios are not used; price and market capitalization were independently reconciled."
+}

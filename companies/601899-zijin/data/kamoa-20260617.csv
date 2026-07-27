@@ -1,0 +1,8 @@
+metric,2026_low,2026_high,2027_low,2027_high,unit,basis,source
+copper_production_revised,290,330,380,420,kt,100pct_project,Ivanhoe June 2026 investor presentation
+copper_production_previous,380,420,500,540,kt,100pct_project,Ivanhoe June 2026 investor presentation
+zijin_attributable_copper_revised,114.84,130.68,150.48,166.32,kt,39.6pct_equity_researcher_calculation,Ivanhoe June 2026 investor presentation
+C1_cash_cost,2.60,3.00,2.10,2.50,USD_per_lb,100pct_project,Ivanhoe June 2026 investor presentation
+expansion_capex,600,850,300,450,USD_m,100pct_project,Ivanhoe June 2026 investor presentation
+sustaining_capex,500,550,450,500,USD_m,100pct_project,Ivanhoe June 2026 investor presentation
+total_capex,1100,1400,750,950,USD_m,100pct_project,Ivanhoe June 2026 investor presentation

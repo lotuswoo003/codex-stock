@@ -1,0 +1,7 @@
+date,event,amount_m,shares_m,price_cny,detail,source
+2025-03-31,valuation_base,140.3965,,,target_equity_book_value_27.3589m_valuation_premium_413.16pct,2026-restructuring-report
+2026-03-28,final_transaction_terms,140.0000,3.451462,32.45,share_consideration_112m_cash_consideration_28m,2026-restructuring-report
+2026-06-02,target_transfer_complete,,,,Suzhou_Suike_100pct_equity_transferred,2026-06-asset-issuance-implementation
+2026-06-12,asset_purchase_shares_registered,112.0000,3.451462,32.45,registered_total_shares_165.679005m,2026-06-asset-issuance-implementation
+2026-07-10,private_placement_paid,31.999982,0.894104,35.79,net_proceeds_29.610977m_shares_pending_registration,2026-07-private-placement
+2026-07-26,proforma_share_count,,166.573109,,registered_165.679005m_plus_pending_0.894104m,researcher-calculation

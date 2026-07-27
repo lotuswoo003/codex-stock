@@ -1,0 +1,5 @@
+metric,2025A,2026E,2027E,2028E,unit,provider,retrieved_date,limitation
+eps,1.9472,3.1350,3.7273,4.2642,CNY_per_share,Eastmoney RPT_WEB_RESPREDICT,2026-07-26,22 institutions aggregate and methodology can change
+implied_parent_profit,51.7773,83.3619,99.1108,113.3884,CNY_bn,researcher calculation,2026-07-26,EPS multiplied by 26.590714622bn current shares
+price_target_low,,42,,,CNY_per_share,Eastmoney RPT_WEB_RESPREDICT,2026-07-26,vendor aggregate not an independent valuation
+price_target_high,,52,,,CNY_per_share,Eastmoney RPT_WEB_RESPREDICT,2026-07-26,vendor aggregate not an independent valuation

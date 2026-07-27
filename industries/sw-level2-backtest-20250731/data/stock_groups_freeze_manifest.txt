@@ -1,0 +1,9 @@
+as_of=2025-07-31
+group1_count=30
+group1_sha256=ff206c11d7504615ff1072bb0bd45c6f62a29049436bade6e6383493d8ed5fe4
+tournament_sha256=c8ed7f87b7c2363a018c7738e4a32e886db5e2d35264ad36057d9978ce7cc54e
+group2_count=5
+group2_sha256=1727eee7fbb9dfdf3312dd7adf5bed9eabeeb71e8ecc0cbd0ee365bb7c8fea78
+contains_forward_returns=false
+uses_concept_boards=false
+group2_has_industry_quota=false

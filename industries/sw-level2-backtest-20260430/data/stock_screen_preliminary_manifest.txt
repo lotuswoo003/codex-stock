@@ -1,0 +1,10 @@
+as_of=2026-04-30
+universe_industry_count=10
+universe_stock_count=593
+valuation_count=573
+screen_sha256=6a71c3782dc0950cde3f5ab79039ba576c431421eaddd1cc5ac87e5d737fdf3b
+preliminary_sha256=6e8c8911cfa4eb1141665d6a98d731e77ab0fb611ff55610e6195aab2c7a11d7
+contains_forward_returns=false
+uses_concept_boards=false
+loss_makes_turnaround_bucket_not_hard_exclusion=true
+field_aliases=fy2025,q1

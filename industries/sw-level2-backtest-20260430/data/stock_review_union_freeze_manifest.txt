@@ -1,0 +1,6 @@
+as_of=2026-04-30
+protocol=score_top8_union_position_top4
+candidate_count=89
+candidate_sha256=b25e1c0a7a7a399dcaa10d602bb2f127637fd2f7aa4c24229a9ff7ea7d4ef6ba
+contains_forward_returns=false
+uses_concept_boards=false

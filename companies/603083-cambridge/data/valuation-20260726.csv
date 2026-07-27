@@ -1,0 +1,42 @@
+section,metric,value,unit,formula_or_source
+market,A_market_value,45968.140616,CNY_m,275.588373m shares x CNY166.80
+market,H_market_value,6737.226257,CNY_m,92.662m shares x HKD84.20 x 0.86351
+market,combined_market_value,52705.366873,CNY_m,A market value plus H market value
+market,A_premium_to_H_converted,129.41,pct,166.80 divided by (84.20 x 0.86351) minus 1
+reported,TTM_parent_profit,350.380551,CNY_m,2025FY minus 2025Q1 plus 2026Q1
+reported,TTM_PE,150.42,x,combined market value divided by TTM parent profit
+preannouncement,2026H1_parent_profit_low,310.3,CNY_m,company preannouncement
+preannouncement,2026H1_parent_profit_mid,334.8,CNY_m,midpoint
+preannouncement,2026H1_parent_profit_high,359.3,CNY_m,company preannouncement
+sensitivity,H1_mid_simple_annualized_PE,78.71,x,combined market value divided by 669.6m; not a forecast
+reverse_PE,profit_required_at_30x,1756.845562,CNY_m,combined market value divided by 30
+reverse_PE,profit_required_at_40x,1317.634172,CNY_m,combined market value divided by 40
+reverse_PE,profit_required_at_50x,1054.107337,CNY_m,combined market value divided by 50
+reverse_PE,profit_required_at_60x,878.422781,CNY_m,combined market value divided by 60
+sell_side,Huaxin_2026_parent_profit,942,CNY_m,2026-01-22 report
+sell_side,Huaxin_2026_PE_at_combined_market_value,55.95,x,combined market value divided by 942m
+sell_side,Huaxin_2027_parent_profit,1540,CNY_m,2026-01-22 report
+sell_side,Huaxin_2027_PE_at_combined_market_value,34.22,x,combined market value divided by 1540m
+PB,2026Q1_parent_equity,7562.654446,CNY_m,2026Q1 report
+PB,2026Q1_PB,6.97,x,combined market value divided by Q1 parent equity
+PB,H_placement_net_proceeds,1700.838959,CNY_m,HKD1966.97m x 0.86470 on 2026-06-04
+PB,pro_forma_equity_Q1_plus_placement,9263.493405,CNY_m,mechanical only; excludes Q2 movements
+PB,pro_forma_PB,5.69,x,combined market value divided by mechanical pro forma equity
+scenario,stress_2027_parent_profit,500,CNY_m,authorized proxy
+scenario,stress_equity_value,12500,CNY_m,500m x 25PE
+scenario,stress_A_value,35.55,CNY_per_share,30pct A premium allocation with diluted A shares
+scenario,downside_2027_parent_profit,700,CNY_m,authorized proxy
+scenario,downside_equity_value,21000,CNY_m,700m x 30PE
+scenario,downside_A_value,61.20,CNY_per_share,50pct A premium allocation with diluted A shares
+scenario,base_2027_parent_profit,1200,CNY_m,authorized proxy
+scenario,base_equity_value,45600,CNY_m,1200m x 38PE
+scenario,base_equal_value,121.28,CNY_per_share,45600m divided by 376m diluted shares
+scenario,base_A_value,133.63,CNY_per_share,60pct A premium allocation with diluted A shares
+scenario,base_H_value_CNY,83.52,CNY_per_share,60pct A premium allocation with diluted A shares
+target,A_12m_target,135,CNY_per_share,rounded base A value
+target,A_reasonable_low,95,CNY_per_share,1000m profit x 32PE and 50pct premium
+target,A_reasonable_high,165,CNY_per_share,1400m profit x 40PE and 70pct premium
+scenario,strong_2027_parent_profit,1700,CNY_m,authorized proxy
+scenario,strong_equity_value,76500,CNY_m,1700m x 45PE
+scenario,strong_A_value,225.10,CNY_per_share,70pct A premium allocation with diluted A shares
+sentiment,A_trading_upper,290,CNY_per_share,1700m x 55PE and current A premium; rounded

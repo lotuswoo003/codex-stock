@@ -1,0 +1,8 @@
+source,as_of,metric,2025,2026,2027,unit,status
+Huajin_Securities,2025-11-11,revenue,2182,2725,3295,CNY_m,old_forecast
+Huajin_Securities,2025-11-11,parent_net_profit,182,227,275,CNY_m,old_forecast
+Huajin_Securities,2025-11-11,gross_margin,18.0,18.2,18.5,pct,old_forecast
+statutory_actual,2026-04-02,revenue,2105.667,,,CNY_m,reported
+statutory_actual,2026-04-02,parent_net_profit,172.325,,,CNY_m,reported
+statutory_actual,2026-04-02,gross_margin,18.379,,,pct,reported
+Suike_commitment,2026-03-28,deducted_parent_net_profit,,15.1692,16.4909,CNY_m,performance_commitment

@@ -1,0 +1,42 @@
+section,case,input_or_formula,value,units,notes
+snapshot,current,price,294.60,CNY,2026-07-24 close
+snapshot,current,shares,87.00,million_shares,post 0.45 share per share capital increase
+snapshot,current,market_cap,25630.20,CNY_m,price times shares
+reported,current,ttm_parent_np,233.369,CNY_m,2025FY minus 2025Q1 plus 2026Q1
+reported,current,ttm_eps,2.6824,CNY_per_share,ttm parent NP divided by 87m shares
+reported,current,ttm_pe,109.83,times,market cap divided by TTM parent NP
+reported,current,q1_parent_equity,1707.881,CNY_m,2026Q1 statutory report
+reported,current,pb,15.01,times,market cap divided by Q1 parent equity
+sensitivity,h1_midpoint_annualized,annualized_parent_np,350.0,CNY_m,mechanical annualization; not a forecast
+sensitivity,h1_midpoint_annualized,pe,73.23,times,market cap divided by 350m
+reverse_pe,30x,implied_sustainable_parent_np,854.3,CNY_m,market cap divided by 30
+reverse_pe,30x,implied_eps,9.82,CNY_per_share,implied NP divided by shares
+reverse_pe,30x,implied_revenue_at_30pct_margin,2848,CNY_m,implied NP divided by 30pct
+reverse_pe,30x,implied_equipment_units,2205,units,2025 equipment mix and unit revenue proxy
+reverse_pe,40x,implied_sustainable_parent_np,640.8,CNY_m,market cap divided by 40
+reverse_pe,40x,implied_eps,7.36,CNY_per_share,implied NP divided by shares
+reverse_pe,40x,implied_revenue_at_30pct_margin,2136,CNY_m,implied NP divided by 30pct
+reverse_pe,40x,implied_equipment_units,1654,units,2025 equipment mix and unit revenue proxy
+reverse_pe,50x,implied_sustainable_parent_np,512.6,CNY_m,market cap divided by 50
+reverse_pe,50x,implied_eps,5.89,CNY_per_share,implied NP divided by shares
+reverse_pe,50x,implied_revenue_at_30pct_margin,1709,CNY_m,implied NP divided by 30pct
+reverse_pe,50x,implied_equipment_units,1323,units,2025 equipment mix and unit revenue proxy
+reverse_pe,60x,implied_sustainable_parent_np,427.2,CNY_m,market cap divided by 60
+reverse_pe,60x,implied_eps,4.91,CNY_per_share,implied NP divided by shares
+reverse_pe,60x,implied_revenue_at_30pct_margin,1424,CNY_m,implied NP divided by 30pct
+reverse_pe,60x,implied_equipment_units,1103,units,2025 equipment mix and unit revenue proxy
+sell_side,Guojin_2026,parent_np,530,CNY_m,requires H2 NP of about 355m at H1 midpoint
+sell_side,Guojin_2026,current_forward_pe,48.36,times,current market cap divided by 530m
+cash_flow,2025,cfo_less_capex_cash,11.109,CNY_m,CFO minus purchases of long-term assets
+cash_flow,2026Q1,cfo_less_capex_cash,58.600,CNY_m,single quarter; not annualized
+target,base,fy2026_parent_np,393.75,CNY_m,H1 midpoint times 2.25
+target,base,fy2027_parent_np,450.00,CNY_m,authorized estimate
+target,base,valuation_pe,35.00,times,growth premium with capital allocation discount
+target,base,calculated_value_per_share,181.03,CNY,450m times 35 divided by 87m shares
+target,base,rounded_12m_target,180.00,CNY,single 12-month target
+target,reasonable_range,lower,145.00,CNY,approximately 400m times 32 divided by 87m
+target,reasonable_range,upper,220.00,CNY,approximately 480m times 40 divided by 87m
+target,downside,value_per_share,110.34,CNY,320m times 30 divided by 87m
+target,stress,value_per_share,74.71,CNY,260m times 25 divided by 87m
+target,strong_fundamental,value_per_share,336.21,CNY,650m times 45 divided by 87m
+target,sentiment_upper,value_per_share,442.53,CNY,770m sell-side 2027 NP times 50 divided by 87m

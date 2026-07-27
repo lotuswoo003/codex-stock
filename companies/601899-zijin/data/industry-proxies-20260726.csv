@@ -1,0 +1,8 @@
+proxy,2025_avg,2026H1_avg,2026Q1_avg,2026Q2_avg,latest,latest_date,unit,provider,limitation
+COMEX_gold_front_future,3447.35,4687.30,4863.40,4514.03,4070.80,2026-07-24,USD_per_oz,Yahoo Finance chart API,"continuous front future; roll effects; not LBMA fix or company realized price"
+COMEX_copper_front_future,4.8248,5.9781,5.7914,6.1618,6.3575,2026-07-24,USD_per_lb,Yahoo Finance chart API,"continuous front future; roll effects; not LME cash or company realized price"
+USD_CNY,7.1868,6.8639,6.9253,6.8036,6.7718,2026-07-26,CNY_per_USD,Yahoo Finance chart API,"market quote proxy; company translation and settlement rates differ"
+COMEX_gold_Dec2027,,,,,4326.0,2026-07-23,USD_per_oz,Yahoo Finance chart API,"illiquid deferred contract; upper-anchor evidence only"
+COMEX_gold_Dec2028,,,,,4519.0,2026-07-13,USD_per_oz,Yahoo Finance chart API,"stale and illiquid deferred contract; upper-anchor evidence only"
+COMEX_copper_Dec2027,,,,,6.7835,2026-07-24,USD_per_lb,Yahoo Finance chart API,"deferred contract; liquidity not independently verified"
+COMEX_copper_Dec2028,,,,,7.0620,2026-07-17,USD_per_lb,Yahoo Finance chart API,"stale deferred contract; upper-anchor evidence only"

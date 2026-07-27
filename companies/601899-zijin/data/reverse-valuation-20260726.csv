@@ -1,0 +1,7 @@
+anchor,assumption,implied_sustainable_parent_profit_bn,implied_eps_cny,comment
+PE,10x,83.7873,3.1510,approximately the 2026 consensus earnings case
+PE,12x,69.8228,2.6258,requires earnings above 2025A but below 2026H1 annualized
+PE,14x,59.8481,2.2508,close to current TTM earnings
+PE,16x,52.3671,1.9694,close to 2025A earnings
+PB_residual_income,"4.1806x PB; 10% cost of equity; 4% perpetual growth",,7.4189,"implied sustainable ROE 29.1%"
+PB_residual_income,"4.1806x PB; 10% cost of equity; 5% perpetual growth",,7.4189,"implied sustainable ROE 25.9%"

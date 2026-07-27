@@ -1,0 +1,4 @@
+case,current_book_value_m,discount_rate,payout_ratio,explicit_profit_path_m,terminal_roe,terminal_growth,pv_explicit_residual_income_m,pv_terminal_residual_income_m,equity_value_m,value_per_share_cny,notes
+conservative,1707.8806,10.0%,15.0%,425|475|520|560|600,18.0%,5.0%,1003.0,4069.2,6780.0,77.93,five-year residual income model
+neutral,1707.8806,10.0%,15.0%,425|475|520|560|600,22.0%,5.5%,1003.0,6814.3,9525.1,109.48,five-year residual income model
+strong,1707.8806,10.0%,15.0%,425|475|520|560|600,25.0%,6.0%,1003.0,9628.0,12338.8,141.83,five-year residual income model

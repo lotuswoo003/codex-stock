@@ -1,0 +1,8 @@
+case,normalized_parent_np_bn,pe_multiple,equity_value_bn,pe_value_per_share_cny,forward_parent_equity_bn,sustainable_roe_pct,cost_of_equity_pct,perpetual_growth_pct,justified_pb,pb_value_per_share_cny,selected_value_per_share_cny,change_vs_31_51_pct,role
+stress,55,9,495,18.6155,,,,,,,19,-39.70,pressure_boundary
+downside,70,10,700,26.3250,250,22,11,3,2.375,22.3274,24,-23.83,plausible_downside
+base,90,12.5,1125,42.3080,260,30,10,4,4.3333,42.3711,42,33.29,twelve_month_target
+strong,105,14,1470,55.2825,275,34,10,4,5.0000,51.7098,53,68.20,strong_fundamental_value
+sentiment_upper,110,15,1650,62.0517,,,,,,,62,96.76,trading_upper_not_fair_value
+reasonable_range_low,80,11.5,920,34.5985,,,,,,,35,11.08,range_boundary
+reasonable_range_high,95,13.5,1282.5,48.2311,,,,,,,48,52.33,range_boundary

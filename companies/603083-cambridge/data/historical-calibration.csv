@@ -1,0 +1,4 @@
+information_date,price_date,unadjusted_close_cny,contemporaneous_shares_m,market_value_m,latest_known_fy,latest_known_parent_profit_m,static_pe,price_at_38x_latest_profit,source
+2023-03-23,2023-03-23,27.22,261.572826,7120.012324,2022,171.468502,41.52,24.91,Eastmoney raw kline and 2022 annual report
+2024-03-19,2024-03-19,49.51,268.104941,13273.875629,2023,95.018198,139.70,13.47,Eastmoney raw kline and 2023 annual report
+2025-04-08,2025-04-08,30.61,268.041841,8204.760753,2024,166.681205,49.22,23.63,Eastmoney raw kline and 2024 annual report

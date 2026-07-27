@@ -1,0 +1,5 @@
+as_of=2025-07-31
+screen_sha256=a754f938f6be15f0ef9f396546b48c3700ac9062e014d1c59451f965dbea3a88
+candidate_sha256=2343cbc52dcefdfce9306d1a3b6cf814d18b997bf0d71d1ff8552cd3ecfb132b
+contains_forward_returns=false
+uses_concept_boards=false

@@ -1,0 +1,5 @@
+method,metric_period,metric_value,multiple_low,multiple_base,multiple_high,value_per_share_low_cny,value_per_share_base_cny,value_per_share_high_cny,weight_pct,note
+forward_pe,2026E_EPS,1.7114,10.0,11.0,12.0,17.11,18.83,20.54,40,"周期偏强年份低于成长股倍数；杠杆和现金流风险在倍数中折价"
+normalized_pe,2027_normalized_EPS,1.3351,13.0,14.0,15.0,17.36,18.69,20.03,40,"正常化归母利润6.65亿元，不含欣源补偿；周期回落已进入盈利分母，不重复折价"
+forward_pb,2026E_BPS,12.90,1.30,1.40,1.50,16.77,18.06,19.35,20,"由Q1净资产、剩余年度利润和已知分红保守估算"
+weighted_target,12_month_target,,,,,17.00,19.00,21.00,100,"模型加权基准18.62元，目标价取整19.00元；区间结合业绩确认和模型误差"

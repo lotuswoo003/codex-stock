@@ -1,0 +1,6 @@
+valuation_date,raw_close_cny,latest_report_then_available,reported_eps_cny,trailing_pe,information_rule,source
+2022-03-21,11.00,2021FY,0.60,18.3333,price after 2021 annual report publication,Eastmoney unadjusted daily kline and 2021 annual EPS
+2023-03-27,11.99,2022FY,0.76,15.7763,price after 2022 annual report publication,Eastmoney unadjusted daily kline and 2022 annual EPS
+2024-03-25,15.74,2023FY,0.80,19.6750,price after 2023 annual report publication,Eastmoney unadjusted daily kline and 2023 annual EPS
+2025-03-24,18.05,2024FY,1.21,14.9174,price after 2024 annual report publication,Eastmoney unadjusted daily kline and 2024 annual EPS
+2026-03-23,30.58,2025FY,1.95,15.6821,price after 2025 annual report publication,Eastmoney unadjusted daily kline and 2025 annual EPS

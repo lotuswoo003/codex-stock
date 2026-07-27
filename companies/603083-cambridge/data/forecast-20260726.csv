@@ -1,0 +1,10 @@
+year,scenario,optical_sales_m_units,optical_unit_revenue_cny,optical_unit_gp_cny,optical_revenue_m,optical_gp_m,other_revenue_m,other_gp_m,total_revenue_m,total_gp_m,below_gp_net_drag_m,parent_profit_m,h1_parent_profit_m,h2_parent_profit_m,h2_operating_after_tax_proxy_m,h2_fx_loss_m,h2_share_payment_m,source_or_assumption
+2026,stress,1.30,1700,500,2210,650,2800,392,5010,1042,542,500,310.3,189.7,369.7,120,60,authorized proxy
+2026,downside,1.60,1800,600,2880,960,3000,450,5880,1410,760,650,310.3,339.7,499.7,100,60,authorized proxy
+2026,base,2.05,2100,700,4305,1435,3150,500,7455,1935,1000,935,334.8,600.2,680.2,20,60,authorized proxy
+2026,strong,2.40,2300,800,5520,1920,3300,550,8820,2470,1310,1160,359.3,800.7,860.7,0,60,authorized proxy
+2027,stress,1.40,1700,500,2380,700,2800,390,5180,1090,590,500,,,,,,,authorized proxy
+2027,downside,1.90,1900,620,3610,1178,3100,460,6710,1638,938,700,,,,,,,authorized proxy
+2027,base,2.80,2200,760,6160,2128,3300,550,9460,2678,1478,1200,,,,,,,authorized proxy
+2027,strong,3.50,2400,850,8400,2975,3500,600,11900,3575,1875,1700,,,,,,,authorized proxy
+

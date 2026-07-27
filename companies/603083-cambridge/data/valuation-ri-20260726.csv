@@ -1,0 +1,4 @@
+scenario,starting_parent_equity_m,cost_of_equity_pct,payout_pct,profit_2027_m,profit_2028_m,profit_2029_m,profit_2030_m,profit_2031_m,terminal_growth_pct,terminal_roe_pct,equity_value_m,equal_value_per_diluted_share_cny,a_h_premium_pct,a_share_value_cny
+conservative,9263.493405,10,10,1200,1600,2100,2600,3000,4,14,20128.970124,53.53,60,58.99
+neutral,9263.493405,10,10,1200,1600,2100,2600,3000,5,18,30973.936736,82.38,60,90.77
+strong,9263.493405,10,10,1200,1600,2100,2600,3000,5,22,40269.622403,107.10,60,118.01

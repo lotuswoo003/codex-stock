@@ -1,0 +1,4 @@
+scenario,anode_sales_t,company_realized_price_cny_t,anode_revenue_cny,anode_unit_gross_profit_cny_t,anode_gross_profit_cny,other_revenue_cny,other_gross_margin_pct,total_revenue_cny,total_gross_profit_cny,total_gross_margin_pct,below_gross_profit_drag_cny,q2_parent_net_profit_cny,q2_eps_cny,h1_revenue_cny,h1_gross_margin_pct,h1_parent_net_profit_cny,h1_eps_cny,h1_revenue_yoy_pct,h1_parent_net_profit_yoy_pct
+bear,900000,4700,4230000000,480,432000000,450000000,15.0,4680000000,499500000,10.67,390000000,109500000,0.220,9403047645,11.55,315866596,0.634,13.20,-39.62
+base,950000,4850,4607500000,600,570000000,450000000,15.0,5057500000,637500000,12.61,390000000,247500000,0.497,9780547645,12.52,453866596,0.911,17.75,-13.23
+bull,1000000,5000,5000000000,690,690000000,450000000,15.0,5450000000,757500000,13.90,395000000,362500000,0.728,10173047645,13.21,568866596,1.142,22.47,8.75

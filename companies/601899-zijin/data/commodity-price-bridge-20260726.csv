@@ -1,0 +1,4 @@
+commodity,base_period,benchmark_price,benchmark_unit,fx_usdcny,theoretical_cny_price,company_sales_volume,volume_unit,company_weighted_realized_price,realized_unit,realization_bridge,weighted_unit_cost,unit_cost_unit,formula,confidence
+gold,2025,3431.5,USD_per_oz,7.187,792.9078,83161,kg,777.7100,CNY_per_g,0.980833,275.2344,CNY_per_g,"benchmark*fx/31.1034768; company realized/theoretical",medium
+copper,2025,4.825,USD_per_lb,7.187,76450.3049,884943,t,65354.3562,CNY_per_t,0.854861,25461.4365,CNY_per_t,"benchmark*2204.6226218*fx; company realized/theoretical",medium_low
+

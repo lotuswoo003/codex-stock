@@ -1,0 +1,16 @@
+{
+  "security_code": "601899.SH",
+  "security_name": "紫金矿业",
+  "retrieved_at": "2026-07-26 Asia/Shanghai",
+  "price_date": "2026-07-24",
+  "close_cny": 31.51,
+  "current_total_shares": 26590714622,
+  "recalculated_market_cap_cny": 837873417739.22,
+  "vendor_market_cap_cny": 837873417739.22,
+  "ttm_parent_profit_cny": 61689942197,
+  "recalculated_ttm_pe": 13.5820,
+  "q1_parent_equity_cny": 200417222123,
+  "recalculated_pb": 4.1806,
+  "source": "Eastmoney push2 quote API; share count reconciled to 2026Q1 report and 2026 interim dividend announcement",
+  "limitations": "Vendor PE/PB are not used. TTM profit equals 2025A less 2025Q1 plus 2026Q1."
+}

@@ -1,0 +1,5 @@
+scenario,h1_parent_np_m,h2_to_h1,h2_parent_np_m,fy2026_parent_np_m,net_margin_pct,implied_revenue_m,equipment_revenue_share_pct,unit_revenue_m,implied_equipment_units,unit_gross_profit_k,spares_gp_as_equipment_gp_pct,total_gross_profit_m,below_gp_net_drag_m,fy2027_parent_np_m,valuation_pe,equity_value_m,value_per_share_cny,confidence
+stress,175.00,0.60,105.00,280.00,26.0,1076.9,91.0,1.15,852,520,11.0,491.9,211.9,260,25,6500,74.71,low
+downside,175.00,0.90,157.50,332.50,27.5,1209.1,91.0,1.18,932,560,11.0,579.6,247.1,320,30,9600,110.34,low-medium
+base,175.00,1.25,218.75,393.75,29.0,1357.8,91.0,1.22,1013,630,11.0,708.2,314.5,450,35,15750,181.03,medium-low
+strong,175.00,2.00,350.00,525.00,30.0,1750.0,91.0,1.28,1244,720,11.0,994.3,469.3,650,45,29250,336.21,low

@@ -1,0 +1,6 @@
+scenario,gold_2026h2_usd_oz,copper_2026h2_usd_lb,gold_2027_usd_oz,copper_2027_usd_lb,gold_2028_usd_oz,copper_2028_usd_lb,fy2026_parent_np_rmb_bn,normalized_2027_parent_np_rmb_bn,valuation_pe,pe_value_cny_per_share,selected_value_cny_per_share,confidence,method
+stress,3300,4.6,3000,4.2,3000,4.3,62,55,9,18.62,19,low,"H1 reported anchor plus commodity realization bridge and discounted volume"
+downside,3600,5.2,3400,4.8,3500,5.0,69,68,10,25.57,24,medium_low,"H1 reported anchor plus commodity realization bridge and discounted volume"
+base,4100,5.9,4000,5.6,3900,5.8,80,85,12.5,39.96,40,medium_low,"H1 reported anchor plus commodity realization bridge and 2027 volume proxy"
+strong,4700,6.5,4800,6.5,4700,6.7,91,109,13.5,55.34,55,low,"H1 reported anchor plus commodity realization bridge and high plan completion"
+tail_gold_up_50,6300,5.9,6300,5.6,,,95,117,12.5,55.00,,very_low,"gold-only tail test; persistent-price PE value is not the selected 12-month value"

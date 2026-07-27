@@ -1,0 +1,4 @@
+central_probability_pct,h2_parent_net_profit_low_cny,h2_parent_net_profit_high_cny,fy2026_parent_net_profit_low_cny,fy2026_parent_net_profit_high_cny,method
+80,230678100,488061771,684544696,941928367,"500000-draw triangular Monte Carlo; seed=603612"
+90,197471938,518583073,651338534,972449669,"500000-draw triangular Monte Carlo; seed=603612"
+95,172447899,542443687,626314495,996310283,"500000-draw triangular Monte Carlo; seed=603612"

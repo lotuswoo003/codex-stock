@@ -1,0 +1,7 @@
+year,scenario,derivatives_volume_tonnes,unit_gross_profit_cny_per_tonne,derivatives_gross_profit_cny,other_gross_profit_cny,below_gross_profit_drag_cny,parent_net_profit_cny,assumption_status
+2026E,downside,,,,,,-35000000,authorized estimate; H1 uses company low end -10m and H2 -25m
+2026E,base,,,,,,37500000,authorized estimate; H1 midpoint -7.5m and H2 +45m
+2026E,strong,,,,,,100000000,authorized estimate; H1 high end -5m and H2 +105m
+2027N,downside,285000,1300,370500000,20000000,375000000,15500000,authorized normalized estimate
+2027N,base,300000,1700,510000000,25000000,385000000,150000000,authorized normalized estimate
+2027N,strong,310000,2050,635500000,30000000,410000000,255500000,authorized normalized estimate

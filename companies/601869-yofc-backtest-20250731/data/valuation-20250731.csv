@@ -1,0 +1,19 @@
+section,case_or_date,price,shares,implied_equity_value,parent_equity,earnings,metric,multiple_or_value,formula_or_note
+market,2025-07-25,40.31,757905108,30551154903,11768245740,769655234,TTM_reported_PE,39.69,price*shares/TTM_parent_profit
+market,2025-07-25,40.31,757905108,30551154903,11768245740,386036981,TTM_deducted_PE,79.14,price*shares/TTM_deducted_parent_profit
+market,2025-07-25,40.31,757905108,30551154903,11768245740,,PB,2.60,price*shares/2025Q1_parent_equity
+market,2025-07-31,50.85,757905108,38539474742,11768245740,769655234,TTM_reported_PE,50.07,price*shares/TTM_parent_profit
+market,2025-07-31,50.85,757905108,38539474742,11768245740,386036981,TTM_deducted_PE,99.83,price*shares/TTM_deducted_parent_profit
+market,2025-07-31,50.85,757905108,38539474742,11768245740,,PB,3.27,price*shares/2025Q1_parent_equity
+reverse,2025-07-25_at_25x,40.31,757905108,30551154903,,1222046196,implied_sustainable_profit,1222046196,market_cap/25
+reverse,2025-07-25_at_30x,40.31,757905108,30551154903,,1018371830,implied_sustainable_profit,1018371830,market_cap/30
+reverse,2025-07-25_at_35x,40.31,757905108,30551154903,,872890140,implied_sustainable_profit,872890140,market_cap/35
+reverse,2025-07-31_at_25x,50.85,757905108,38539474742,,1541578990,implied_sustainable_profit,1541578990,market_cap/25
+reverse,2025-07-31_at_30x,50.85,757905108,38539474742,,1284649158,implied_sustainable_profit,1284649158,market_cap/30
+reverse,2025-07-31_at_35x,50.85,757905108,38539474742,,1101127850,implied_sustainable_profit,1101127850,market_cap/35
+fair_value,downside,20.00,757905108,15158102160,,450000000,PB_cross_check,1.25,"弱复苏下PE结果过低，取约1.25x 2025E BVPS作为资产锚"
+fair_value,base_low,27.00,757905108,20463437916,,800000000,normalized_PE,25.6,"2026E normalized profit low end"
+fair_value,base_target,31.00,757905108,23495058348,,850000000,normalized_PE,27.6,"12-month target; PB约1.95x估计年末每股净资产"
+fair_value,base_high,35.00,757905108,26526678780,,900000000,normalized_PE,29.5,"2026E normalized profit high end"
+fair_value,strong,45.00,757905108,34105729860,,1150000000,normalized_PE,29.7,"已商业化AI/数通产品和海外兑现；仍不计空芯规模利润"
+sentiment,trading_upper_bound,53.00,757905108,40168970724,,,not_fundamental_value,,"接近7月31日盘中高点；仅作当时情绪边界，不作为目标价"

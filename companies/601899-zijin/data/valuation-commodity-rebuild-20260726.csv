@@ -1,0 +1,6 @@
+scenario,normalized_parent_np_rmb_bn,pe,pe_value_cny_per_share,pb_crosscheck_cny_per_share,selected_value_cny_per_share,interpretation
+stress,55,9,18.62,,19,"macro risk-off for metals plus execution miss"
+downside,68,10,25.57,22.3,24,"gold risk premium fades and copper surplus builds"
+base,85,12.5,39.96,40.0,40,"commodity outlook base plus discounted volume ramp"
+strong,109,13.5,55.34,52.0,55,"supportive gold macro plus copper disruptions and strong project delivery"
+tail_gold_up_50_persistent,117,12.5,55.00,,,"only if USD6300 gold persists into 2027; temporary excess earnings require 4-6x treatment"
