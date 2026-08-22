@@ -1,0 +1,3 @@
+date,event,share_or_amount,accounting_state,pnl_effect,cash_effect,valuation_treatment,source
+2025-09-11,"merger share registration",3053192530_new_shares,"common-control combination; comparatives restated",not_a_one_off_gain,noncash_share_exchange,"use restated profits and 7525621288 shares only",2025_annual_report
+2025-09-16,"new shares listed",7525621288_total_shares,"China Shipbuilding Industry included from 2025Q3",included_in_consolidated_operations,noncash_share_exchange,"no separate merger premium or goodwill value",2025_annual_report

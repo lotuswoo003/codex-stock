@@ -1,0 +1,15 @@
+metric,case,value,unit,formula_or_note
+price,spot,52.59,CNY_per_share,2026-07-31_close
+shares,latest,0.981318518,bn_shares,2026-07-22_and_Q1
+market_cap,spot,51.607541,bn_CNY,price_x_shares
+parent_equity,2026Q1,25.580834,bn_CNY,statutory_report
+pb,spot,2.0174,x,market_cap_div_parent_equity
+net_debt_lower_bound,2026Q1,11.679114,bn_CNY,short_debt_plus_current_noncurrent_plus_long_debt_minus_cash
+net_debt_including_long_payable,2026Q1,12.361959,bn_CNY,lower_bound_plus_long_payable
+implied_sustainable_profit,PE_15x,3.440503,bn_CNY,market_cap_div_15
+implied_sustainable_profit,PE_18x,2.867086,bn_CNY,market_cap_div_18
+implied_sustainable_profit,PE_20x,2.580377,bn_CNY,market_cap_div_20
+implied_sustainable_profit,PE_22x,2.345797,bn_CNY,market_cap_div_22
+TTM_parent_profit,through_2026Q1,0.376870,bn_CNY,2025_FY_minus_2025Q1_plus_2026Q1
+TTM_parent_profit,H1_guidance_midpoint,1.053662,bn_CNY,2025_FY_minus_2025H1_plus_2026H1_mid
+unit_gp_sensitivity,150bn_sqm_after_tax,0.1275,bn_CNY_per_0.01_CNY_sqm,15bn_sqm_x_0.01_x_85pct

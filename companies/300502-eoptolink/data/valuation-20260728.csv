@@ -1,0 +1,5 @@
+scenario,normalized_2027_parent_profit_cny_bn,pe_multiple,equity_value_cny_bn,value_per_share_cny,selected_value_per_share_cny
+stress,11,25,275,197.24,200
+downside,13.5,28,378,271.11,270
+base,18,36,648,464.76,465
+strong,22.5,40,900,645.51,645

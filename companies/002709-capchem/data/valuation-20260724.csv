@@ -1,0 +1,6 @@
+scenario,method,profit_or_bps_cny,profit_unit,multiple,equity_value_cny_bn,shares_bn,value_per_share_cny,selected_value_per_share_cny
+stress,normalized_PE,2.0,bn,15.0,30.0,2.038562,14.72,15.0
+downside,normalized_PE,2.8,bn,17.0,47.6,2.038562,23.35,23.0
+base,normalized_PE,4.2,bn,19.0,79.8,2.038562,39.14,38.0
+base,forward_PB,11.3,cny_per_share,3.0,69.31,2.038562,33.90,38.0
+strong,normalized_PE,6.0,bn,18.0,108.0,2.038562,52.98,53.0

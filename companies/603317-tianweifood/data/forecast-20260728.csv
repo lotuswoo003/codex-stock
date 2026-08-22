@@ -1,0 +1,5 @@
+scenario,2026_parent_profit_cny_bn,normalized_parent_profit_cny_bn,key_driver,confidence
+stress,0.50,0.45,"weak sell-through and raw-material normalization reverse margin gains",low
+downside,0.65,0.60,"volume recovery is limited and H2 cost benefit narrows",medium-low
+base,0.82,0.78,"H1 guidance achieved; seasonally stronger H2 with partial margin normalization",medium-low
+strong,0.95,0.95,"online and offline volume both improve while cost discipline holds",low

@@ -1,0 +1,14 @@
+layer,scenario,earnings_or_equity_cny_bn,multiple,value_cny_bn,value_cny_per_share,weight_or_role,notes
+forward_PE,base_2027,3.25,17.0,55.25,56.30,primary,pure_play_scale_offset_by_debt_and_proxy_risk
+forward_PB,base_2026_end_equity,27.70,2.0,55.40,56.45,independent_crosscheck,starting_Q1_equity_plus_base_profit_less_buyback_rounding
+normalized_PE,base,2.83,18.0,50.94,51.91,consistency_only,shares_same_earnings_bridge_with_forward_PE
+downside_PE,2027_downside,1.20,18.0,21.60,22.01,tail_input,not_used_alone_due_to_asset_value
+downside_PB,stress_asset_value,26.80,1.2,32.16,32.77,tail_input,allows_for_impairment_and_low_ROE
+strong_PE,2027_strong,5.02,15.0,75.30,76.73,strong_value,high_cycle_profit_gets_lower_multiple
+sentiment_PE,2027_strong,5.02,17.5,87.85,89.52,trading_upper_bound,not_fundamental_target
+target,base_12m,,,54.95,56.00,conclusion,rounded_from_PE_and_PB_anchors
+reasonable_range,lower,,,39.25,40.00,subjective_credible_range,not_statistical_interval
+reasonable_range,upper,,,70.65,72.00,subjective_credible_range,not_statistical_interval
+tail,downside,,,29.44,30.00,stress,combined_PE_and_PB_judgment
+tail,strong,,,75.56,77.00,strong_fundamental,rounded
+tail,sentiment,,,88.31,90.00,trading_only,rounded

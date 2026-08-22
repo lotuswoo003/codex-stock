@@ -1,0 +1,5 @@
+stock_code,stock_name,price_cny,report_count,eps_2026_cny,eps_2027_cny,forward_pe_2026,forward_pe_2027,comparability,source
+002812,恩捷股份,52.59,17,2.2872,3.7270,22.99,14.11,target,public_consensus_and_spot_snapshot
+300568,星源材质,13.33,5,0.5100,0.8925,26.14,14.94,direct_separator_peer,public_consensus_and_spot_snapshot
+002080,中材科技,43.14,8,1.761125,2.281875,24.50,18.91,diversified_separator_peer,public_consensus_and_spot_snapshot
+002709,天赐材料,35.74,18,3.301471,3.800756,10.83,9.40,battery_material_cycle_crosscheck_not_direct_peer,public_consensus_and_spot_snapshot

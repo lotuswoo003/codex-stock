@@ -1,0 +1,5 @@
+scenario,layer,fy2026_revenue_cny_bn,fy2026_parent_profit_cny_bn,normalized_2027_parent_profit_cny_bn,fy2027_fcf_cny_bn,gross_margin_pct,confidence,notes
+stress,pressure_test,500,70,70,45,21.5,low,multiple adverse extremes including utilization and overseas execution
+downside,subjective_range,520,78,82,58,22.5,medium_low,price competition offsets most volume growth
+base,authorized_estimate,560,90,100,76,23.5,medium,volume growth remains strong; margin below 2025; capex stays elevated
+strong,subjective_range,610,100,118,92,24.5,low,storage and overseas mix lift while new capacity ramps well

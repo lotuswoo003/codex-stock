@@ -21,6 +21,7 @@
 | 2026-07-26抓取 | 东方财富 F10 | 历史财务、资产负债表和分产品结构化字段 | `data/financials.csv`、`data/segments.csv` | 结构化字段只作交叉核验；关键 2025/2026Q1 数字回到法定报告。 |
 | 2026-07-26抓取 | 东方财富盈利预测 | 22 家机构 EPS 与目标价汇总 | `data/expectations-20260726.csv`；https://datacenter-web.eastmoney.com/api/data/v1/get?reportName=RPT_WEB_RESPREDICT | 只代表市场预期；机构样本、口径与更新时间可变，不作为独立估值结论。 |
 | 2026-07-26抓取 | 东方财富历史K线 | 年报发布后首个交易日未复权收盘价 | `data/market-history.csv`；https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.601899 | 只用于内部历史PE尺度校准；未调整市场环境差异。 |
+| 2026-07-28抓取 | 东方财富公开 F10 + 腾讯行情回退 | 2026-07-28 收盘价 31.69 元、价格日股本 26,590,714,622 股 | `data/raw-eastmoney-20260728.json` | 仅刷新价格、市值和反向估值；不改变 2026-07-26 商品模型。 |
 
 ## B/C级：项目运营与行业代理
 

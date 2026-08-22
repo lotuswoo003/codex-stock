@@ -1,0 +1,14 @@
+item,value,unit,formula_or_note
+close_price,31.69,CNY_per_share,2026-07-28 close
+price_date_total_shares,26.590714622,billion_shares,Tencent public quote fallback
+market_cap,842.6596,CNY_bn,price_times_shares
+ttm_parent_profit,61.690,CNY_bn,2025A minus 2025H1 plus 2026H1 preannouncement
+ttm_pe,13.66,x,market_cap_div_ttm_profit
+latest_parent_equity,200.4172,CNY_bn,2026Q1
+current_pb,4.20,x,market_cap_div_parent_equity
+implied_profit_10x,84.266,CNY_bn,market_cap_div_10
+implied_profit_12x,70.222,CNY_bn,market_cap_div_12
+implied_profit_14x,60.190,CNY_bn,market_cap_div_14
+implied_profit_16x,52.666,CNY_bn,market_cap_div_16
+base_target,40,CNY_per_share,unchanged from commodity model
+base_target_upside,26.22,percent,target_div_price_minus_1

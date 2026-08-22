@@ -1,0 +1,2526 @@
+﻿{
+    "generated_at":  "2026-07-28 22:04:27 +08:00",
+    "provider":  "Eastmoney public web APIs",
+    "quote":  {
+                  "security_code":  "601899.SH",
+                  "security_name":  "紫金矿业",
+                  "trade_time":  "2026-07-28 16:14:56",
+                  "close_cny":  31.69,
+                  "open_cny":  31.2,
+                  "high_cny":  31.8,
+                  "low_cny":  31.03,
+                  "previous_close_cny":  31.77,
+                  "change_pct":  -0.25,
+                  "volume_shares":  187063000,
+                  "turnover_cny":  5875930000,
+                  "market_cap_cny":  842660000000,
+                  "float_market_cap_cny":  652871000000,
+                  "provider_pe":  13.66,
+                  "provider_pb":  4.45,
+                  "turnover_rate_pct":  0.91,
+                  "float_shares":  20601793140,
+                  "total_shares":  26590714622,
+                  "quote_provider":  "Tencent public quote API fallback"
+              },
+    "financials":  [
+                       {
+                           "report_date":  "2026-03-31 00:00:00",
+                           "notice_date":  "2026-04-22 00:00:00",
+                           "report_type":  "一季报",
+                           "eps_cny":  0.755,
+                           "bps_cny":  7.418933205038,
+                           "parent_equity_cny":  197274735654.845270665636,
+                           "revenue_cny":  98497579591,
+                           "parent_net_profit_cny":  20079391507,
+                           "deducted_net_profit_cny":  18458909011,
+                           "operating_cash_flow_cny":  27831931440,
+                           "investing_cash_flow_cny":  -12955774189,
+                           "financing_cash_flow_cny":  15058916897,
+                           "gross_margin_pct":  36.3257532424,
+                           "weighted_roe_pct":  10.35,
+                           "debt_asset_pct":  51.3712485683,
+                           "current_ratio":  1.344828305993,
+                           "quick_ratio":  1.055485629778,
+                           "provider_interest_debt_pct":  32.9219633274,
+                           "interest_coverage":  34.400223649839,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2025-12-31 00:00:00",
+                           "notice_date":  "2026-03-21 00:00:00",
+                           "report_type":  "年报",
+                           "eps_cny":  1.95,
+                           "bps_cny":  6.9175680929,
+                           "parent_equity_cny":  183943079036.5566843838,
+                           "revenue_cny":  349079082852,
+                           "parent_net_profit_cny":  51777327785,
+                           "deducted_net_profit_cny":  50723514740,
+                           "operating_cash_flow_cny":  75429516296,
+                           "investing_cash_flow_cny":  -47392554262,
+                           "financing_cash_flow_cny":  5532343919,
+                           "gross_margin_pct":  27.7273101047,
+                           "weighted_roe_pct":  33.04,
+                           "debt_asset_pct":  51.5585878245,
+                           "current_ratio":  1.144602219821,
+                           "quick_ratio":  0.838667769524,
+                           "provider_interest_debt_pct":  32.1282179727,
+                           "interest_coverage":  21.533919468562,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2025-09-30 00:00:00",
+                           "notice_date":  "2025-10-18 00:00:00",
+                           "report_type":  "三季报",
+                           "eps_cny":  1.425,
+                           "bps_cny":  6.310084134075,
+                           "parent_equity_cny":  167789646449.998310944650,
+                           "revenue_cny":  254199543240,
+                           "parent_net_profit_cny":  37863620974,
+                           "deducted_net_profit_cny":  34126643303,
+                           "operating_cash_flow_cny":  52107388420,
+                           "investing_cash_flow_cny":  -37841176203,
+                           "financing_cash_flow_cny":  18065343585,
+                           "gross_margin_pct":  24.9343830147,
+                           "weighted_roe_pct":  25.45,
+                           "debt_asset_pct":  53.0096428305,
+                           "current_ratio":  1.199436534097,
+                           "quick_ratio":  0.917445745916,
+                           "provider_interest_debt_pct":  35.1677474206,
+                           "interest_coverage":  19.968821731169,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2025-06-30 00:00:00",
+                           "notice_date":  "2025-08-27 00:00:00",
+                           "report_type":  "中报",
+                           "eps_cny":  0.877,
+                           "bps_cny":  5.285212082793,
+                           "parent_equity_cny":  140537566210.294899699246,
+                           "revenue_cny":  167710853231,
+                           "parent_net_profit_cny":  23291752471,
+                           "deducted_net_profit_cny":  21623977106,
+                           "operating_cash_flow_cny":  28829856948,
+                           "investing_cash_flow_cny":  -29083084292,
+                           "financing_cash_flow_cny":  3520689018,
+                           "gross_margin_pct":  23.7509231082,
+                           "weighted_roe_pct":  16.11,
+                           "debt_asset_pct":  56.3649016953,
+                           "current_ratio":  0.970160184812,
+                           "quick_ratio":  0.656561159716,
+                           "provider_interest_debt_pct":  38.0020263293,
+                           "interest_coverage":  18.550884898851,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2025-03-31 00:00:00",
+                           "notice_date":  "2025-04-12 00:00:00",
+                           "report_type":  "一季报",
+                           "eps_cny":  0.383,
+                           "bps_cny":  5.430353908593,
+                           "parent_equity_cny":  144396991079.858736546846,
+                           "revenue_cny":  78928282916,
+                           "parent_net_profit_cny":  10166777095,
+                           "deducted_net_profit_cny":  9881295308,
+                           "operating_cash_flow_cny":  12528238721,
+                           "investing_cash_flow_cny":  -7790801994,
+                           "financing_cash_flow_cny":  3025339272,
+                           "gross_margin_pct":  22.8859705135,
+                           "weighted_roe_pct":  7.12,
+                           "debt_asset_pct":  54.8895639878,
+                           "current_ratio":  1.026043819368,
+                           "quick_ratio":  0.704226793975,
+                           "provider_interest_debt_pct":  37.3938262218,
+                           "interest_coverage":  16.617824342852,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2024-12-31 00:00:00",
+                           "notice_date":  "2025-03-22 00:00:00",
+                           "report_type":  "年报",
+                           "eps_cny":  1.21,
+                           "bps_cny":  5.199052858447,
+                           "parent_equity_cny":  138246530863.657539112034,
+                           "revenue_cny":  303639957153,
+                           "parent_net_profit_cny":  32050602437,
+                           "deducted_net_profit_cny":  31692529659,
+                           "operating_cash_flow_cny":  48860346839,
+                           "investing_cash_flow_cny":  -32238447068,
+                           "financing_cash_flow_cny":  -4428870908,
+                           "gross_margin_pct":  20.3740603826,
+                           "weighted_roe_pct":  25.89,
+                           "debt_asset_pct":  55.1876145531,
+                           "current_ratio":  0.99152888516,
+                           "quick_ratio":  0.657676835731,
+                           "provider_interest_debt_pct":  37.5936883314,
+                           "interest_coverage":  11.569539500583,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2024-09-30 00:00:00",
+                           "notice_date":  "2024-10-19 00:00:00",
+                           "report_type":  "三季报",
+                           "eps_cny":  0.923,
+                           "bps_cny":  4.98748833409,
+                           "parent_equity_cny":  132620878972.34138406398,
+                           "revenue_cny":  230396480019,
+                           "parent_net_profit_cny":  24357458921,
+                           "deducted_net_profit_cny":  23747426596,
+                           "operating_cash_flow_cny":  36109037266,
+                           "investing_cash_flow_cny":  -20790871245,
+                           "financing_cash_flow_cny":  -7290380481,
+                           "gross_margin_pct":  19.5315541801,
+                           "weighted_roe_pct":  20.22,
+                           "debt_asset_pct":  55.3830479151,
+                           "current_ratio":  1.084801429618,
+                           "quick_ratio":  0.698506673904,
+                           "provider_interest_debt_pct":  38.7762241983,
+                           "interest_coverage":  10.786920244167,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2024-06-30 00:00:00",
+                           "notice_date":  "2024-08-24 00:00:00",
+                           "report_type":  "中报",
+                           "eps_cny":  0.574,
+                           "bps_cny":  4.696998106389,
+                           "parent_equity_cny":  124896536227.064293919958,
+                           "revenue_cny":  150416514457,
+                           "parent_net_profit_cny":  15084385658,
+                           "deducted_net_profit_cny":  15432981734,
+                           "operating_cash_flow_cny":  20446829834,
+                           "investing_cash_flow_cny":  -13038060993,
+                           "financing_cash_flow_cny":  -675658292,
+                           "gross_margin_pct":  19.1526618543,
+                           "weighted_roe_pct":  12.98,
+                           "debt_asset_pct":  56.6541305619,
+                           "current_ratio":  1.063743066896,
+                           "quick_ratio":  0.664518620857,
+                           "provider_interest_debt_pct":  40.4011728709,
+                           "interest_coverage":  9.665373543372,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2024-03-31 00:00:00",
+                           "notice_date":  "2024-04-23 00:00:00",
+                           "report_type":  "一季报",
+                           "eps_cny":  0.238,
+                           "bps_cny":  4.43289220869,
+                           "parent_equity_cny":  117873771671.36305846518,
+                           "revenue_cny":  74776621392,
+                           "parent_net_profit_cny":  6260843273,
+                           "deducted_net_profit_cny":  6223991585,
+                           "operating_cash_flow_cny":  8172074230,
+                           "investing_cash_flow_cny":  -7890822459,
+                           "financing_cash_flow_cny":  2403036000,
+                           "gross_margin_pct":  16.6050512337,
+                           "weighted_roe_pct":  5.58,
+                           "debt_asset_pct":  58.2950728064,
+                           "current_ratio":  0.945024229532,
+                           "quick_ratio":  0.59533286372,
+                           "provider_interest_debt_pct":  41.6630828476,
+                           "interest_coverage":  8.28184249452,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2023-12-31 00:00:00",
+                           "notice_date":  "2024-03-23 00:00:00",
+                           "report_type":  "年报",
+                           "eps_cny":  0.8,
+                           "bps_cny":  4.083552785623,
+                           "parent_equity_cny":  108584586766.374337479506,
+                           "revenue_cny":  293403242878,
+                           "parent_net_profit_cny":  21119419571,
+                           "deducted_net_profit_cny":  21616538793,
+                           "operating_cash_flow_cny":  36860066015,
+                           "investing_cash_flow_cny":  -33964609456,
+                           "financing_cash_flow_cny":  -5816988269,
+                           "gross_margin_pct":  15.8073155239,
+                           "weighted_roe_pct":  21.43,
+                           "debt_asset_pct":  59.6616633797,
+                           "current_ratio":  0.922146547584,
+                           "quick_ratio":  0.574216317574,
+                           "provider_interest_debt_pct":  41.8706272921,
+                           "interest_coverage":  7.354794341073,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2023-09-30 00:00:00",
+                           "notice_date":  "2023-10-28 00:00:00",
+                           "report_type":  "三季报",
+                           "eps_cny":  0.615,
+                           "bps_cny":  3.922134860012,
+                           "parent_equity_cny":  104292368771.577011495464,
+                           "revenue_cny":  225007761249,
+                           "parent_net_profit_cny":  16164921291,
+                           "deducted_net_profit_cny":  15207525015,
+                           "operating_cash_flow_cny":  25723188523,
+                           "investing_cash_flow_cny":  -24180440592,
+                           "financing_cash_flow_cny":  -6137080149,
+                           "gross_margin_pct":  15.158224466,
+                           "weighted_roe_pct":  16.76,
+                           "debt_asset_pct":  59.0247016007,
+                           "current_ratio":  0.972138751709,
+                           "quick_ratio":  0.573509305594,
+                           "provider_interest_debt_pct":  41.1686385082,
+                           "interest_coverage":  7.642868148436,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2023-06-30 00:00:00",
+                           "notice_date":  "2023-08-26 00:00:00",
+                           "report_type":  "中报",
+                           "eps_cny":  0.391,
+                           "bps_cny":  3.758287725584,
+                           "parent_equity_cny":  99935556378.369592289248,
+                           "revenue_cny":  150333695834,
+                           "parent_net_profit_cny":  10302151544,
+                           "deducted_net_profit_cny":  9655314949,
+                           "operating_cash_flow_cny":  16027707277,
+                           "investing_cash_flow_cny":  -14851343569,
+                           "financing_cash_flow_cny":  -1915371697,
+                           "gross_margin_pct":  14.6506467009,
+                           "weighted_roe_pct":  10.76,
+                           "debt_asset_pct":  58.9400737297,
+                           "current_ratio":  1.084093715087,
+                           "quick_ratio":  0.665632720574,
+                           "provider_interest_debt_pct":  42.0606945719,
+                           "interest_coverage":  7.507204730656,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2023-03-31 00:00:00",
+                           "notice_date":  "2023-04-28 00:00:00",
+                           "report_type":  "一季报",
+                           "eps_cny":  0.207,
+                           "bps_cny":  3.638411299265,
+                           "parent_equity_cny":  96747956536.215853352830,
+                           "revenue_cny":  74944985235,
+                           "parent_net_profit_cny":  5441834217,
+                           "deducted_net_profit_cny":  5368981577,
+                           "operating_cash_flow_cny":  7829053840,
+                           "investing_cash_flow_cny":  -7594231666,
+                           "financing_cash_flow_cny":  -1586072335,
+                           "gross_margin_pct":  15.5292701139,
+                           "weighted_roe_pct":  5.89,
+                           "debt_asset_pct":  58.5111957634,
+                           "current_ratio":  1.091757659175,
+                           "quick_ratio":  0.676823013463,
+                           "provider_interest_debt_pct":  40.5018224755,
+                           "interest_coverage":  8.119615335607,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2022-12-31 00:00:00",
+                           "notice_date":  "2023-03-25 00:00:00",
+                           "report_type":  "年报",
+                           "eps_cny":  0.76,
+                           "bps_cny":  3.378089776416,
+                           "parent_equity_cny":  89825821212.173641954752,
+                           "revenue_cny":  270328998459,
+                           "parent_net_profit_cny":  20042045977,
+                           "deducted_net_profit_cny":  19531070917,
+                           "operating_cash_flow_cny":  28678502360,
+                           "investing_cash_flow_cny":  -50980951795,
+                           "financing_cash_flow_cny":  27257976781,
+                           "gross_margin_pct":  15.7381250715,
+                           "weighted_roe_pct":  25.29,
+                           "debt_asset_pct":  59.3341516944,
+                           "current_ratio":  1.119074991523,
+                           "quick_ratio":  0.724189483602,
+                           "provider_interest_debt_pct":  41.4204321538,
+                           "interest_coverage":  9.706660035305,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2022-09-30 00:00:00",
+                           "notice_date":  "2022-10-22 00:00:00",
+                           "report_type":  "三季报",
+                           "eps_cny":  0.635,
+                           "bps_cny":  3.203027232891,
+                           "parent_equity_cny":  85170783076.298913032202,
+                           "revenue_cny":  204191144709,
+                           "parent_net_profit_cny":  16667124548,
+                           "deducted_net_profit_cny":  15923077503,
+                           "operating_cash_flow_cny":  21948447561,
+                           "investing_cash_flow_cny":  -30136792819,
+                           "financing_cash_flow_cny":  13524919252,
+                           "gross_margin_pct":  15.5984143918,
+                           "weighted_roe_pct":  21.37,
+                           "debt_asset_pct":  58.2937823863,
+                           "current_ratio":  1.283479481656,
+                           "quick_ratio":  0.807264876236,
+                           "provider_interest_debt_pct":  39.84009395,
+                           "interest_coverage":  11.875865935302,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2022-06-30 00:00:00",
+                           "notice_date":  "2022-08-13 00:00:00",
+                           "report_type":  "中报",
+                           "eps_cny":  0.48,
+                           "bps_cny":  2.942266475548,
+                           "parent_equity_cny":  78236968193.174609062856,
+                           "revenue_cny":  132457528131,
+                           "parent_net_profit_cny":  12630033097,
+                           "deducted_net_profit_cny":  12024218650,
+                           "operating_cash_flow_cny":  15575769525,
+                           "investing_cash_flow_cny":  -21822894668,
+                           "financing_cash_flow_cny":  10261980991,
+                           "gross_margin_pct":  17.1352761472,
+                           "weighted_roe_pct":  16.62,
+                           "debt_asset_pct":  59.1051515927,
+                           "current_ratio":  1.176751633744,
+                           "quick_ratio":  0.725944821194,
+                           "provider_interest_debt_pct":  39.3325009658,
+                           "interest_coverage":  15.188792705385,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2022-03-31 00:00:00",
+                           "notice_date":  "2022-04-12 00:00:00",
+                           "report_type":  "一季报",
+                           "eps_cny":  0.233,
+                           "bps_cny":  2.982501303118,
+                           "parent_equity_cny":  79306841010.953856791396,
+                           "revenue_cny":  64770745546,
+                           "parent_net_profit_cny":  6123805269,
+                           "deducted_net_profit_cny":  6042914344,
+                           "operating_cash_flow_cny":  7427862529,
+                           "investing_cash_flow_cny":  -12217669025,
+                           "financing_cash_flow_cny":  13718508962,
+                           "gross_margin_pct":  17.318382891,
+                           "weighted_roe_pct":  8.19,
+                           "debt_asset_pct":  56.5551691389,
+                           "current_ratio":  1.102156377116,
+                           "quick_ratio":  0.697930804338,
+                           "provider_interest_debt_pct":  39.3870505817,
+                           "interest_coverage":  17.928459940009,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2021-12-31 00:00:00",
+                           "notice_date":  "2022-03-19 00:00:00",
+                           "report_type":  "年报",
+                           "eps_cny":  0.6,
+                           "bps_cny":  2.697837647387,
+                           "parent_equity_cny":  71737430978.155580992714,
+                           "revenue_cny":  225102488592,
+                           "parent_net_profit_cny":  15672870591,
+                           "deducted_net_profit_cny":  14680534183,
+                           "operating_cash_flow_cny":  26072237601,
+                           "investing_cash_flow_cny":  -23764951478,
+                           "financing_cash_flow_cny":  23320387,
+                           "gross_margin_pct":  15.4380199234,
+                           "weighted_roe_pct":  23.97,
+                           "debt_asset_pct":  55.4652250096,
+                           "current_ratio":  0.935626066873,
+                           "quick_ratio":  0.55177206815,
+                           "provider_interest_debt_pct":  37.8340319437,
+                           "interest_coverage":  12.739752695839,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2021-09-30 00:00:00",
+                           "notice_date":  "2021-10-16 00:00:00",
+                           "report_type":  "三季报",
+                           "eps_cny":  0.44,
+                           "bps_cny":  2.503419871896,
+                           "parent_equity_cny":  66567723392.630334063312,
+                           "revenue_cny":  168975537944,
+                           "parent_net_profit_cny":  11302418374,
+                           "deducted_net_profit_cny":  10489318454,
+                           "operating_cash_flow_cny":  17814544258,
+                           "investing_cash_flow_cny":  -21128114288,
+                           "financing_cash_flow_cny":  4450325358,
+                           "gross_margin_pct":  14.7816830933,
+                           "weighted_roe_pct":  17.99,
+                           "debt_asset_pct":  54.7818097123,
+                           "current_ratio":  0.964429869779,
+                           "quick_ratio":  0.575735209769,
+                           "provider_interest_debt_pct":  37.9713346287,
+                           "interest_coverage":  12.709232107648,
+                           "total_shares":  26590714622
+                       },
+                       {
+                           "report_date":  "2021-06-30 00:00:00",
+                           "notice_date":  "2021-07-31 00:00:00",
+                           "report_type":  "中报",
+                           "eps_cny":  0.262,
+                           "bps_cny":  2.370123205151,
+                           "parent_equity_cny":  63023269767.150201417922,
+                           "revenue_cny":  109863361694,
+                           "parent_net_profit_cny":  6649028398,
+                           "deducted_net_profit_cny":  6112600270,
+                           "operating_cash_flow_cny":  12025055353,
+                           "investing_cash_flow_cny":  -12191454840,
+                           "financing_cash_flow_cny":  5171988414,
+                           "gross_margin_pct":  14.478048087,
+                           "weighted_roe_pct":  11.04,
+                           "debt_asset_pct":  55.4926891277,
+                           "current_ratio":  0.878821811773,
+                           "quick_ratio":  0.5596395074,
+                           "provider_interest_debt_pct":  37.5531587969,
+                           "interest_coverage":  12.348512423036,
+                           "total_shares":  26590714622
+                       }
+                   ],
+    "balance_sheets":  [
+                           {
+                               "report_date":  "2026-03-31 00:00:00",
+                               "notice_date":  "2026-04-22 00:00:00",
+                               "total_assets_cny":  549920131226,
+                               "fixed_assets_cny":  116191308210,
+                               "cash_cny":  99392840041,
+                               "accounts_receivable_cny":  8356060642,
+                               "inventory_cny":  40491201658,
+                               "total_liabilities_cny":  282500837539,
+                               "accounts_payable_cny":  24980949653,
+                               "total_equity_cny":  267419293687,
+                               "debt_asset_pct":  51.3712485683,
+                               "current_ratio":  1.344828305993
+                           },
+                           {
+                               "report_date":  "2025-12-31 00:00:00",
+                               "notice_date":  "2026-04-22 00:00:00",
+                               "total_assets_cny":  512005142450,
+                               "fixed_assets_cny":  117041644314,
+                               "cash_cny":  65576737700,
+                               "accounts_receivable_cny":  9308395310,
+                               "inventory_cny":  39612522210,
+                               "total_liabilities_cny":  263982621036,
+                               "accounts_payable_cny":  24155898150,
+                               "total_equity_cny":  248022521414,
+                               "debt_asset_pct":  51.5585878245,
+                               "current_ratio":  1.144602219821
+                           },
+                           {
+                               "report_date":  "2025-09-30 00:00:00",
+                               "notice_date":  "2025-10-18 00:00:00",
+                               "total_assets_cny":  483007569343,
+                               "fixed_assets_cny":  107677144130,
+                               "cash_cny":  68092072522,
+                               "accounts_receivable_cny":  7505355169,
+                               "inventory_cny":  33241195115,
+                               "total_liabilities_cny":  256040587353,
+                               "accounts_payable_cny":  19074268181,
+                               "total_equity_cny":  226966981990,
+                               "debt_asset_pct":  53.0096428305,
+                               "current_ratio":  1.199436534097
+                           },
+                           {
+                               "report_date":  "2025-06-30 00:00:00",
+                               "notice_date":  "2025-08-27 00:00:00",
+                               "total_assets_cny":  439743195741,
+                               "fixed_assets_cny":  103995107151,
+                               "cash_cny":  35727408646,
+                               "accounts_receivable_cny":  9271711391,
+                               "inventory_cny":  35562684581,
+                               "total_liabilities_cny":  247860819991,
+                               "accounts_payable_cny":  18886188724,
+                               "total_equity_cny":  191882375750,
+                               "debt_asset_pct":  56.3649016953,
+                               "current_ratio":  0.970160184812
+                           },
+                           {
+                               "report_date":  "2025-03-31 00:00:00",
+                               "notice_date":  "2025-04-12 00:00:00",
+                               "total_assets_cny":  411646821529,
+                               "fixed_assets_cny":  92721836086,
+                               "cash_cny":  40221361867,
+                               "accounts_receivable_cny":  8134990443,
+                               "inventory_cny":  35695217814,
+                               "total_liabilities_cny":  225951145507,
+                               "accounts_payable_cny":  20095249403,
+                               "total_equity_cny":  185695676022,
+                               "debt_asset_pct":  54.8895639878,
+                               "current_ratio":  1.026043819368
+                           },
+                           {
+                               "report_date":  "2024-12-31 00:00:00",
+                               "notice_date":  "2026-03-21 00:00:00",
+                               "total_assets_cny":  396610730026,
+                               "fixed_assets_cny":  92307458161,
+                               "cash_cny":  31690884267,
+                               "accounts_receivable_cny":  6811753955,
+                               "inventory_cny":  33313199379,
+                               "total_liabilities_cny":  218880000963,
+                               "accounts_payable_cny":  18422703112,
+                               "total_equity_cny":  177730729063,
+                               "debt_asset_pct":  55.1876145531,
+                               "current_ratio":  0.99152888516
+                           },
+                           {
+                               "report_date":  "2024-09-30 00:00:00",
+                               "notice_date":  "2024-10-19 00:00:00",
+                               "total_assets_cny":  378055900562,
+                               "fixed_assets_cny":  85075815849,
+                               "cash_cny":  26184654709,
+                               "accounts_receivable_cny":  7256852528,
+                               "inventory_cny":  32833087985,
+                               "total_liabilities_cny":  209378880554,
+                               "accounts_payable_cny":  14347005308,
+                               "total_equity_cny":  168677020008,
+                               "debt_asset_pct":  55.3830479151,
+                               "current_ratio":  1.084801429618
+                           },
+                           {
+                               "report_date":  "2024-06-30 00:00:00",
+                               "notice_date":  "2024-08-24 00:00:00",
+                               "total_assets_cny":  368876382001,
+                               "fixed_assets_cny":  83586610037,
+                               "cash_cny":  25190025947,
+                               "accounts_receivable_cny":  7218015637,
+                               "inventory_cny":  33696665459,
+                               "total_liabilities_cny":  208983707071,
+                               "accounts_payable_cny":  14730267236,
+                               "total_equity_cny":  159892674930,
+                               "debt_asset_pct":  56.6541305619,
+                               "current_ratio":  1.063743066896
+                           },
+                           {
+                               "report_date":  "2024-03-31 00:00:00",
+                               "notice_date":  "2024-04-23 00:00:00",
+                               "total_assets_cny":  355906653868,
+                               "fixed_assets_cny":  81363382897,
+                               "cash_cny":  21148086273,
+                               "accounts_receivable_cny":  8125146010,
+                               "inventory_cny":  30565445368,
+                               "total_liabilities_cny":  207476042995,
+                               "accounts_payable_cny":  14724230340,
+                               "total_equity_cny":  148430610873,
+                               "debt_asset_pct":  58.2950728064,
+                               "current_ratio":  0.945024229532
+                           },
+                           {
+                               "report_date":  "2023-12-31 00:00:00",
+                               "notice_date":  "2025-03-22 00:00:00",
+                               "total_assets_cny":  343005706012,
+                               "fixed_assets_cny":  81465916360,
+                               "cash_cny":  18448716808,
+                               "accounts_receivable_cny":  7777908320,
+                               "inventory_cny":  29289613313,
+                               "total_liabilities_cny":  204642909694,
+                               "accounts_payable_cny":  14428441602,
+                               "total_equity_cny":  138362796318,
+                               "debt_asset_pct":  59.6616633797,
+                               "current_ratio":  0.922146547584
+                           },
+                           {
+                               "report_date":  "2023-09-30 00:00:00",
+                               "notice_date":  "2023-10-28 00:00:00",
+                               "total_assets_cny":  330804735031,
+                               "fixed_assets_cny":  80640897367,
+                               "cash_cny":  17237321783,
+                               "accounts_receivable_cny":  8051009878,
+                               "inventory_cny":  32425001129,
+                               "total_liabilities_cny":  195256507733,
+                               "accounts_payable_cny":  14882061022,
+                               "total_equity_cny":  135548227298,
+                               "debt_asset_pct":  59.0247016007,
+                               "current_ratio":  0.972138751709
+                           },
+                           {
+                               "report_date":  "2023-06-30 00:00:00",
+                               "notice_date":  "2023-08-26 00:00:00",
+                               "total_assets_cny":  326550093749,
+                               "fixed_assets_cny":  79430672581,
+                               "cash_cny":  20679880061,
+                               "accounts_receivable_cny":  8417271303,
+                               "inventory_cny":  31187693410,
+                               "total_liabilities_cny":  192468866020,
+                               "accounts_payable_cny":  12996098709,
+                               "total_equity_cny":  134081227729,
+                               "debt_asset_pct":  58.9400737297,
+                               "current_ratio":  1.084093715087
+                           },
+                           {
+                               "report_date":  "2023-03-31 00:00:00",
+                               "notice_date":  "2023-04-28 00:00:00",
+                               "total_assets_cny":  315363969494,
+                               "fixed_assets_cny":  75356035224,
+                               "cash_cny":  18930529869,
+                               "accounts_receivable_cny":  8244648262,
+                               "inventory_cny":  30598976065,
+                               "total_liabilities_cny":  184523229558,
+                               "accounts_payable_cny":  11896011424,
+                               "total_equity_cny":  130840739936,
+                               "debt_asset_pct":  58.5111957634,
+                               "current_ratio":  1.091757659175
+                           },
+                           {
+                               "report_date":  "2022-12-31 00:00:00",
+                               "notice_date":  "2024-03-23 00:00:00",
+                               "total_assets_cny":  306044139470,
+                               "fixed_assets_cny":  72746422792,
+                               "cash_cny":  20243737052,
+                               "accounts_receivable_cny":  7916964606,
+                               "inventory_cny":  28103963625,
+                               "total_liabilities_cny":  181588693965,
+                               "accounts_payable_cny":  11757464637,
+                               "total_equity_cny":  124455445505,
+                               "debt_asset_pct":  59.3341516944,
+                               "current_ratio":  1.119074991523
+                           },
+                           {
+                               "report_date":  "2022-09-30 00:00:00",
+                               "notice_date":  "2022-10-22 00:00:00",
+                               "total_assets_cny":  286770456652,
+                               "fixed_assets_cny":  70206664746,
+                               "cash_cny":  21153300153,
+                               "accounts_receivable_cny":  8412254303,
+                               "inventory_cny":  30709130580,
+                               "total_liabilities_cny":  167169345949,
+                               "accounts_payable_cny":  11790864660,
+                               "total_equity_cny":  119601110703,
+                               "debt_asset_pct":  58.2937823863,
+                               "current_ratio":  1.283479481656
+                           },
+                           {
+                               "report_date":  "2022-06-30 00:00:00",
+                               "notice_date":  "2022-08-13 00:00:00",
+                               "total_assets_cny":  271566824733,
+                               "fixed_assets_cny":  67468145983,
+                               "cash_cny":  19595573847,
+                               "accounts_receivable_cny":  8895306239,
+                               "inventory_cny":  30672623634,
+                               "total_liabilities_cny":  160509983434,
+                               "accounts_payable_cny":  13141048584,
+                               "total_equity_cny":  111056841299,
+                               "debt_asset_pct":  59.1051515927,
+                               "current_ratio":  1.176751633744
+                           },
+                           {
+                               "report_date":  "2022-03-31 00:00:00",
+                               "notice_date":  "2022-04-12 00:00:00",
+                               "total_assets_cny":  233574764907,
+                               "fixed_assets_cny":  63598424363,
+                               "cash_cny":  23296187276,
+                               "accounts_receivable_cny":  3384791238,
+                               "inventory_cny":  22668099713,
+                               "total_liabilities_cny":  132098603359,
+                               "accounts_payable_cny":  9042992174,
+                               "total_equity_cny":  101476161548,
+                               "debt_asset_pct":  56.5551691389,
+                               "current_ratio":  1.102156377116
+                           },
+                           {
+                               "report_date":  "2021-12-31 00:00:00",
+                               "notice_date":  "2023-03-25 00:00:00",
+                               "total_assets_cny":  208594678123,
+                               "fixed_assets_cny":  55597154905,
+                               "cash_cny":  14221780252,
+                               "accounts_receivable_cny":  2445223101,
+                               "inventory_cny":  19308800678,
+                               "total_liabilities_cny":  115697507579,
+                               "accounts_payable_cny":  7442318423,
+                               "total_equity_cny":  92897170544,
+                               "debt_asset_pct":  55.4652250096,
+                               "current_ratio":  0.935626066873
+                           },
+                           {
+                               "report_date":  "2021-09-30 00:00:00",
+                               "notice_date":  "2021-10-16 00:00:00",
+                               "total_assets_cny":  203976836970,
+                               "fixed_assets_cny":  49935029160,
+                               "cash_cny":  13644924581,
+                               "accounts_receivable_cny":  1730071809,
+                               "inventory_cny":  19386878295,
+                               "total_liabilities_cny":  111742202686,
+                               "accounts_payable_cny":  5131364754,
+                               "total_equity_cny":  92234634284,
+                               "debt_asset_pct":  54.7818097123,
+                               "current_ratio":  0.964429869779
+                           },
+                           {
+                               "report_date":  "2021-06-30 00:00:00",
+                               "notice_date":  "2021-07-31 00:00:00",
+                               "total_assets_cny":  198662029033,
+                               "fixed_assets_cny":  48116757218,
+                               "cash_cny":  17507796458,
+                               "accounts_receivable_cny":  1526031423,
+                               "inventory_cny":  16578607564,
+                               "total_liabilities_cny":  110242902186,
+                               "accounts_payable_cny":  4639528460,
+                               "total_equity_cny":  88419126847,
+                               "debt_asset_pct":  55.4926891277,
+                               "current_ratio":  0.878821811773
+                           }
+                       ],
+    "segments":  [
+                     {
+                         "report_date":  "2026-03-31 00:00:00",
+                         "product":  "其他",
+                         "revenue_cny":  35930009100,
+                         "revenue_share_pct":  36.478100,
+                         "cost_cny":  39305542000,
+                         "gross_profit_cny":  -3375532900,
+                         "gross_margin_pct":  -9.394700
+                     },
+                     {
+                         "report_date":  "2026-03-31 00:00:00",
+                         "product":  "矿山产金",
+                         "revenue_cny":  23431484700,
+                         "revenue_share_pct":  23.788900,
+                         "cost_cny":  6113017300,
+                         "gross_profit_cny":  17318467400,
+                         "gross_margin_pct":  73.911100
+                     },
+                     {
+                         "report_date":  "2026-03-31 00:00:00",
+                         "product":  "冶炼产铜",
+                         "revenue_cny":  15783704400,
+                         "revenue_share_pct":  16.024500,
+                         "cost_cny":  15733033300,
+                         "gross_profit_cny":  50671100,
+                         "gross_margin_pct":  0.32100
+                     },
+                     {
+                         "report_date":  "2026-03-31 00:00:00",
+                         "product":  "矿山产铜精矿",
+                         "revenue_cny":  13892970200,
+                         "revenue_share_pct":  14.104900,
+                         "cost_cny":  4051541300,
+                         "gross_profit_cny":  9841428900,
+                         "gross_margin_pct":  70.837500
+                     },
+                     {
+                         "report_date":  "2026-03-31 00:00:00",
+                         "product":  "矿山产电解铜",
+                         "revenue_cny":  2568428700,
+                         "revenue_share_pct":  2.607600,
+                         "cost_cny":  1124901600,
+                         "gross_profit_cny":  1443527100,
+                         "gross_margin_pct":  56.202700
+                     },
+                     {
+                         "report_date":  "2026-03-31 00:00:00",
+                         "product":  "矿山产电积铜",
+                         "revenue_cny":  2165059700,
+                         "revenue_share_pct":  2.198100,
+                         "cost_cny":  831093600,
+                         "gross_profit_cny":  1333966100,
+                         "gross_margin_pct":  61.613400
+                     },
+                     {
+                         "report_date":  "2026-03-31 00:00:00",
+                         "product":  "冶炼产锌",
+                         "revenue_cny":  1861011200,
+                         "revenue_share_pct":  1.889400,
+                         "cost_cny":  1906826300,
+                         "gross_profit_cny":  -45815100,
+                         "gross_margin_pct":  -2.461800
+                     },
+                     {
+                         "report_date":  "2026-03-31 00:00:00",
+                         "product":  "矿山产银",
+                         "revenue_cny":  1585306000,
+                         "revenue_share_pct":  1.609500,
+                         "cost_cny":  228540500,
+                         "gross_profit_cny":  1356765500,
+                         "gross_margin_pct":  85.583800
+                     },
+                     {
+                         "report_date":  "2026-03-31 00:00:00",
+                         "product":  "矿山产锌",
+                         "revenue_cny":  1279605600,
+                         "revenue_share_pct":  1.299100,
+                         "cost_cny":  720861600,
+                         "gross_profit_cny":  558744000,
+                         "gross_margin_pct":  43.665300
+                     },
+                     {
+                         "report_date":  "2025-12-31 00:00:00",
+                         "product":  "其它",
+                         "revenue_cny":  268571220000,
+                         "revenue_share_pct":  76.937100,
+                         "cost_cny":  246752420000,
+                         "gross_profit_cny":  21818800000,
+                         "gross_margin_pct":  8.12400
+                     },
+                     {
+                         "report_date":  "2025-12-31 00:00:00",
+                         "product":  "冶炼加工及贸易金",
+                         "revenue_cny":  125822210000,
+                         "revenue_share_pct":  36.04400,
+                         "cost_cny":  124520100000,
+                         "gross_profit_cny":  1302110000,
+                         "gross_margin_pct":  1.034900
+                     },
+                     {
+                         "report_date":  "2025-12-31 00:00:00",
+                         "product":  "冶炼产铜",
+                         "revenue_cny":  49968070000,
+                         "revenue_share_pct":  14.314300,
+                         "cost_cny":  48926760000,
+                         "gross_profit_cny":  1041310000,
+                         "gross_margin_pct":  2.08400
+                     },
+                     {
+                         "report_date":  "2025-12-31 00:00:00",
+                         "product":  "矿山产铜精矿",
+                         "revenue_cny":  42376570000,
+                         "revenue_share_pct":  12.139500,
+                         "cost_cny":  14896770000,
+                         "gross_profit_cny":  27479800000,
+                         "gross_margin_pct":  64.846700
+                     },
+                     {
+                         "report_date":  "2025-12-31 00:00:00",
+                         "product":  "矿山产金锭",
+                         "revenue_cny":  39757980000,
+                         "revenue_share_pct":  11.389400,
+                         "cost_cny":  16384040000,
+                         "gross_profit_cny":  23373940000,
+                         "gross_margin_pct":  58.790600
+                     },
+                     {
+                         "report_date":  "2025-12-31 00:00:00",
+                         "product":  "矿山产金精矿",
+                         "revenue_cny":  24917160000,
+                         "revenue_share_pct":  7.13800,
+                         "cost_cny":  6504730000,
+                         "gross_profit_cny":  18412430000,
+                         "gross_margin_pct":  73.894600
+                     },
+                     {
+                         "report_date":  "2025-12-31 00:00:00",
+                         "product":  "矿山产电解铜",
+                         "revenue_cny":  8805370000,
+                         "revenue_share_pct":  2.522500,
+                         "cost_cny":  4490250000,
+                         "gross_profit_cny":  4315120000,
+                         "gross_margin_pct":  49.005600
+                     },
+                     {
+                         "report_date":  "2025-12-31 00:00:00",
+                         "product":  "冶炼产锌",
+                         "revenue_cny":  8198230000,
+                         "revenue_share_pct":  2.348500,
+                         "cost_cny":  8367810000,
+                         "gross_profit_cny":  -169580000,
+                         "gross_margin_pct":  -2.068500
+                     },
+                     {
+                         "report_date":  "2025-12-31 00:00:00",
+                         "product":  "矿山产电积铜",
+                         "revenue_cny":  6652940000,
+                         "revenue_share_pct":  1.905900,
+                         "cost_cny":  3144900000,
+                         "gross_profit_cny":  3508040000,
+                         "gross_margin_pct":  52.729200
+                     },
+                     {
+                         "report_date":  "2025-12-31 00:00:00",
+                         "product":  "矿山产锌",
+                         "revenue_cny":  5286650000,
+                         "revenue_share_pct":  1.514500,
+                         "cost_cny":  3496790000,
+                         "gross_profit_cny":  1789860000,
+                         "gross_margin_pct":  33.856200
+                     },
+                     {
+                         "report_date":  "2025-12-31 00:00:00",
+                         "product":  "矿山产银",
+                         "revenue_cny":  2958010000,
+                         "revenue_share_pct":  0.847400,
+                         "cost_cny":  912490000,
+                         "gross_profit_cny":  2045520000,
+                         "gross_margin_pct":  69.151900
+                     },
+                     {
+                         "report_date":  "2025-12-31 00:00:00",
+                         "product":  "铁精矿",
+                         "revenue_cny":  734820000,
+                         "revenue_share_pct":  0.210500,
+                         "cost_cny":  284320000,
+                         "gross_profit_cny":  450500000,
+                         "gross_margin_pct":  61.307500
+                     },
+                     {
+                         "report_date":  "2025-12-31 00:00:00",
+                         "product":  "内部抵消数",
+                         "revenue_cny":  -234970150000,
+                         "revenue_share_pct":  -67.311400,
+                         "cost_cny":  -226392540000,
+                         "gross_profit_cny":  -8577610000,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2025-06-30 00:00:00",
+                         "product":  "贸易精炼等其他销售收入",
+                         "revenue_cny":  116694560000,
+                         "revenue_share_pct":  69.580800,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2025-06-30 00:00:00",
+                         "product":  "矿山产金",
+                         "revenue_cny":  26454750000,
+                         "revenue_share_pct":  15.77400,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2025-06-30 00:00:00",
+                         "product":  "冶炼产铜",
+                         "revenue_cny":  26081490000,
+                         "revenue_share_pct":  15.551500,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2025-06-30 00:00:00",
+                         "product":  "矿山产铜精矿",
+                         "revenue_cny":  19953090000,
+                         "revenue_share_pct":  11.897300,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2025-06-30 00:00:00",
+                         "product":  "冶炼产锌",
+                         "revenue_cny":  4255700000,
+                         "revenue_share_pct":  2.537500,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2025-06-30 00:00:00",
+                         "product":  "矿山产电解铜",
+                         "revenue_cny":  4123280000,
+                         "revenue_share_pct":  2.458600,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2025-06-30 00:00:00",
+                         "product":  "矿山产电积铜",
+                         "revenue_cny":  3184940000,
+                         "revenue_share_pct":  1.899100,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2025-06-30 00:00:00",
+                         "product":  "矿山产锌",
+                         "revenue_cny":  2653640000,
+                         "revenue_share_pct":  1.582300,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2025-06-30 00:00:00",
+                         "product":  "矿山产银",
+                         "revenue_cny":  1269260000,
+                         "revenue_share_pct":  0.756800,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2025-06-30 00:00:00",
+                         "product":  "铁精矿",
+                         "revenue_cny":  379410000,
+                         "revenue_share_pct":  0.226200,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2025-06-30 00:00:00",
+                         "product":  "内部销售抵消数",
+                         "revenue_cny":  -37339270000,
+                         "revenue_share_pct":  -22.264100,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2024-12-31 00:00:00",
+                         "product":  "其它",
+                         "revenue_cny":  202708660000,
+                         "revenue_share_pct":  66.759500,
+                         "cost_cny":  190257750000,
+                         "gross_profit_cny":  12450910000,
+                         "gross_margin_pct":  6.142300
+                     },
+                     {
+                         "report_date":  "2024-12-31 00:00:00",
+                         "product":  "冶炼加工及贸易金",
+                         "revenue_cny":  125501150000,
+                         "revenue_share_pct":  41.332200,
+                         "cost_cny":  124937700000,
+                         "gross_profit_cny":  563450000,
+                         "gross_margin_pct":  0.44900
+                     },
+                     {
+                         "report_date":  "2024-12-31 00:00:00",
+                         "product":  "冶炼产铜",
+                         "revenue_cny":  49360970000,
+                         "revenue_share_pct":  16.256400,
+                         "cost_cny":  48350990000,
+                         "gross_profit_cny":  1009980000,
+                         "gross_margin_pct":  2.046100
+                     },
+                     {
+                         "report_date":  "2024-12-31 00:00:00",
+                         "product":  "矿山产铜精矿",
+                         "revenue_cny":  34954830000,
+                         "revenue_share_pct":  11.511900,
+                         "cost_cny":  11874170000,
+                         "gross_profit_cny":  23080660000,
+                         "gross_margin_pct":  66.0300
+                     },
+                     {
+                         "report_date":  "2024-12-31 00:00:00",
+                         "product":  "矿山产金锭",
+                         "revenue_cny":  20315590000,
+                         "revenue_share_pct":  6.690700,
+                         "cost_cny":  10937330000,
+                         "gross_profit_cny":  9378260000,
+                         "gross_margin_pct":  46.162900
+                     },
+                     {
+                         "report_date":  "2024-12-31 00:00:00",
+                         "product":  "矿山产金精矿",
+                         "revenue_cny":  14977180000,
+                         "revenue_share_pct":  4.932500,
+                         "cost_cny":  4696790000,
+                         "gross_profit_cny":  10280390000,
+                         "gross_margin_pct":  68.640400
+                     },
+                     {
+                         "report_date":  "2024-12-31 00:00:00",
+                         "product":  "矿山产电解铜",
+                         "revenue_cny":  8104380000,
+                         "revenue_share_pct":  2.669100,
+                         "cost_cny":  4387430000,
+                         "gross_profit_cny":  3716950000,
+                         "gross_margin_pct":  45.863500
+                     },
+                     {
+                         "report_date":  "2024-12-31 00:00:00",
+                         "product":  "冶炼产锌",
+                         "revenue_cny":  7551160000,
+                         "revenue_share_pct":  2.486900,
+                         "cost_cny":  7201370000,
+                         "gross_profit_cny":  349790000,
+                         "gross_margin_pct":  4.632300
+                     },
+                     {
+                         "report_date":  "2024-12-31 00:00:00",
+                         "product":  "矿山产锌",
+                         "revenue_cny":  5766250000,
+                         "revenue_share_pct":  1.89900,
+                         "cost_cny":  3375450000,
+                         "gross_profit_cny":  2390800000,
+                         "gross_margin_pct":  41.46200
+                     },
+                     {
+                         "report_date":  "2024-12-31 00:00:00",
+                         "product":  "矿山产电积铜",
+                         "revenue_cny":  5112470000,
+                         "revenue_share_pct":  1.683700,
+                         "cost_cny":  2638100000,
+                         "gross_profit_cny":  2474370000,
+                         "gross_margin_pct":  48.398700
+                     },
+                     {
+                         "report_date":  "2024-12-31 00:00:00",
+                         "product":  "矿山产银",
+                         "revenue_cny":  2010320000,
+                         "revenue_share_pct":  0.662100,
+                         "cost_cny":  784120000,
+                         "gross_profit_cny":  1226200000,
+                         "gross_margin_pct":  60.995300
+                     },
+                     {
+                         "report_date":  "2024-12-31 00:00:00",
+                         "product":  "铁精矿",
+                         "revenue_cny":  440130000,
+                         "revenue_share_pct":  0.14500,
+                         "cost_cny":  117030000,
+                         "gross_profit_cny":  323100000,
+                         "gross_margin_pct":  73.410100
+                     },
+                     {
+                         "report_date":  "2024-12-31 00:00:00",
+                         "product":  "内部抵消数",
+                         "revenue_cny":  -173163130000,
+                         "revenue_share_pct":  -57.029100,
+                         "cost_cny":  -167782060000,
+                         "gross_profit_cny":  -5381070000,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2024-06-30 00:00:00",
+                         "product":  "冶炼产品",
+                         "revenue_cny":  89270279020,
+                         "revenue_share_pct":  59.348700,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2024-06-30 00:00:00",
+                         "product":  "矿产品",
+                         "revenue_cny":  46026934901,
+                         "revenue_share_pct":  30.599700,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2024-06-30 00:00:00",
+                         "product":  "其他",
+                         "revenue_cny":  25768993311,
+                         "revenue_share_pct":  17.131800,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2024-06-30 00:00:00",
+                         "product":  "贸易",
+                         "revenue_cny":  20713766183,
+                         "revenue_share_pct":  13.770900,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2024-06-30 00:00:00",
+                         "product":  "抵消",
+                         "revenue_cny":  -31363458958,
+                         "revenue_share_pct":  -20.851100,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2024-03-31 00:00:00",
+                         "product":  "其他",
+                         "revenue_cny":  43017490000,
+                         "revenue_share_pct":  57.52800,
+                         "cost_cny":  40680240000,
+                         "gross_profit_cny":  2337250000,
+                         "gross_margin_pct":  5.433300
+                     },
+                     {
+                         "report_date":  "2024-03-31 00:00:00",
+                         "product":  "冶炼加工及贸易金",
+                         "revenue_cny":  27039740000,
+                         "revenue_share_pct":  36.160700,
+                         "cost_cny":  26910840000,
+                         "gross_profit_cny":  128900000,
+                         "gross_margin_pct":  0.476700
+                     },
+                     {
+                         "report_date":  "2024-03-31 00:00:00",
+                         "product":  "冶炼产铜",
+                         "revenue_cny":  11530310000,
+                         "revenue_share_pct":  15.419700,
+                         "cost_cny":  11222070000,
+                         "gross_profit_cny":  308240000,
+                         "gross_margin_pct":  2.673300
+                     },
+                     {
+                         "report_date":  "2024-03-31 00:00:00",
+                         "product":  "矿山产铜",
+                         "revenue_cny":  11315540000,
+                         "revenue_share_pct":  15.132500,
+                         "cost_cny":  4770440000,
+                         "gross_profit_cny":  6545100000,
+                         "gross_margin_pct":  57.841700
+                     },
+                     {
+                         "report_date":  "2024-03-31 00:00:00",
+                         "product":  "矿山产金",
+                         "revenue_cny":  7317680000,
+                         "revenue_share_pct":  9.786100,
+                         "cost_cny":  3562270000,
+                         "gross_profit_cny":  3755410000,
+                         "gross_margin_pct":  51.319700
+                     },
+                     {
+                         "report_date":  "2024-03-31 00:00:00",
+                         "product":  "冶炼产锌",
+                         "revenue_cny":  1702870000,
+                         "revenue_share_pct":  2.277300,
+                         "cost_cny":  1607300000,
+                         "gross_profit_cny":  95570000,
+                         "gross_margin_pct":  5.612300
+                     },
+                     {
+                         "report_date":  "2024-03-31 00:00:00",
+                         "product":  "矿山产锌",
+                         "revenue_cny":  979300000,
+                         "revenue_share_pct":  1.309600,
+                         "cost_cny":  696410000,
+                         "gross_profit_cny":  282890000,
+                         "gross_margin_pct":  28.88700
+                     },
+                     {
+                         "report_date":  "2024-03-31 00:00:00",
+                         "product":  "矿山产银",
+                         "revenue_cny":  365840000,
+                         "revenue_share_pct":  0.489200,
+                         "cost_cny":  176890000,
+                         "gross_profit_cny":  188950000,
+                         "gross_margin_pct":  51.648300
+                     },
+                     {
+                         "report_date":  "2024-03-31 00:00:00",
+                         "product":  "铁精矿",
+                         "revenue_cny":  222990000,
+                         "revenue_share_pct":  0.298200,
+                         "cost_cny":  48210000,
+                         "gross_profit_cny":  174780000,
+                         "gross_margin_pct":  78.380200
+                     },
+                     {
+                         "report_date":  "2024-03-31 00:00:00",
+                         "product":  "内部抵消数",
+                         "revenue_cny":  -28715140000,
+                         "revenue_share_pct":  -38.401200,
+                         "cost_cny":  -27314750000,
+                         "gross_profit_cny":  -1400390000,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2023-12-31 00:00:00",
+                         "product":  "其它",
+                         "revenue_cny":  183864500000,
+                         "revenue_share_pct":  62.666100,
+                         "cost_cny":  172923130000,
+                         "gross_profit_cny":  10941370000,
+                         "gross_margin_pct":  5.950800
+                     },
+                     {
+                         "report_date":  "2023-12-31 00:00:00",
+                         "product":  "冶炼加工及贸易金",
+                         "revenue_cny":  111256020000,
+                         "revenue_share_pct":  37.919200,
+                         "cost_cny":  110596650000,
+                         "gross_profit_cny":  659370000,
+                         "gross_margin_pct":  0.592700
+                     },
+                     {
+                         "report_date":  "2023-12-31 00:00:00",
+                         "product":  "冶炼产铜",
+                         "revenue_cny":  43731330000,
+                         "revenue_share_pct":  14.904900,
+                         "cost_cny":  42379220000,
+                         "gross_profit_cny":  1352110000,
+                         "gross_margin_pct":  3.091900
+                     },
+                     {
+                         "report_date":  "2023-12-31 00:00:00",
+                         "product":  "矿山产铜精矿",
+                         "revenue_cny":  31663810000,
+                         "revenue_share_pct":  10.791900,
+                         "cost_cny":  12816810000,
+                         "gross_profit_cny":  18847000000,
+                         "gross_margin_pct":  59.522200
+                     },
+                     {
+                         "report_date":  "2023-12-31 00:00:00",
+                         "product":  "矿山产金",
+                         "revenue_cny":  27090560000,
+                         "revenue_share_pct":  9.233200,
+                         "cost_cny":  14880180000,
+                         "gross_profit_cny":  12210380000,
+                         "gross_margin_pct":  45.072500
+                     },
+                     {
+                         "report_date":  "2023-12-31 00:00:00",
+                         "product":  "冶炼产锌",
+                         "revenue_cny":  6391030000,
+                         "revenue_share_pct":  2.178200,
+                         "cost_cny":  5938880000,
+                         "gross_profit_cny":  452150000,
+                         "gross_margin_pct":  7.074800
+                     },
+                     {
+                         "report_date":  "2023-12-31 00:00:00",
+                         "product":  "矿山产电积铜",
+                         "revenue_cny":  5409930000,
+                         "revenue_share_pct":  1.843900,
+                         "cost_cny":  2866710000,
+                         "gross_profit_cny":  2543220000,
+                         "gross_margin_pct":  47.010200
+                     },
+                     {
+                         "report_date":  "2023-12-31 00:00:00",
+                         "product":  "矿山产锌",
+                         "revenue_cny":  4918230000,
+                         "revenue_share_pct":  1.676300,
+                         "cost_cny":  3844460000,
+                         "gross_profit_cny":  1073770000,
+                         "gross_margin_pct":  21.832400
+                     },
+                     {
+                         "report_date":  "2023-12-31 00:00:00",
+                         "product":  "矿山产电解铜",
+                         "revenue_cny":  4400600000,
+                         "revenue_share_pct":  1.499800,
+                         "cost_cny":  3182680000,
+                         "gross_profit_cny":  1217920000,
+                         "gross_margin_pct":  27.676200
+                     },
+                     {
+                         "report_date":  "2023-12-31 00:00:00",
+                         "product":  "矿山产银",
+                         "revenue_cny":  1438710000,
+                         "revenue_share_pct":  0.490400,
+                         "cost_cny":  708150000,
+                         "gross_profit_cny":  730560000,
+                         "gross_margin_pct":  50.778800
+                     },
+                     {
+                         "report_date":  "2023-12-31 00:00:00",
+                         "product":  "铁精矿",
+                         "revenue_cny":  1226990000,
+                         "revenue_share_pct":  0.418200,
+                         "cost_cny":  485460000,
+                         "gross_profit_cny":  741530000,
+                         "gross_margin_pct":  60.434900
+                     },
+                     {
+                         "report_date":  "2023-12-31 00:00:00",
+                         "product":  "内部抵消数",
+                         "revenue_cny":  -127988470000,
+                         "revenue_share_pct":  -43.62200,
+                         "cost_cny":  -123598260000,
+                         "gross_profit_cny":  -4390210000,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2023-06-30 00:00:00",
+                         "product":  "其他销售收入",
+                         "revenue_cny":  140228370000,
+                         "revenue_share_pct":  93.278100,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2023-06-30 00:00:00",
+                         "product":  "冶炼产铜",
+                         "revenue_cny":  21773930000,
+                         "revenue_share_pct":  14.483700,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2023-06-30 00:00:00",
+                         "product":  "矿山产铜",
+                         "revenue_cny":  19892220000,
+                         "revenue_share_pct":  13.23200,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2023-06-30 00:00:00",
+                         "product":  "矿山产金",
+                         "revenue_cny":  12668250000,
+                         "revenue_share_pct":  8.426800,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2023-06-30 00:00:00",
+                         "product":  "冶炼产锌",
+                         "revenue_cny":  3468050000,
+                         "revenue_share_pct":  2.306900,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2023-06-30 00:00:00",
+                         "product":  "矿山产锌",
+                         "revenue_cny":  2411120000,
+                         "revenue_share_pct":  1.603800,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2023-06-30 00:00:00",
+                         "product":  "铁精矿",
+                         "revenue_cny":  802750000,
+                         "revenue_share_pct":  0.53400,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2023-06-30 00:00:00",
+                         "product":  "矿山产银",
+                         "revenue_cny":  710350000,
+                         "revenue_share_pct":  0.472500,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2023-06-30 00:00:00",
+                         "product":  "内部销售抵消数",
+                         "revenue_cny":  -51621340000,
+                         "revenue_share_pct":  -34.337800,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-12-31 00:00:00",
+                         "product":  "贸易收入",
+                         "revenue_cny":  120307950000,
+                         "revenue_share_pct":  44.504300,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-12-31 00:00:00",
+                         "product":  "冶炼加工金",
+                         "revenue_cny":  100580280000,
+                         "revenue_share_pct":  37.206600,
+                         "cost_cny":  100026620000,
+                         "gross_profit_cny":  553660000,
+                         "gross_margin_pct":  0.550500
+                     },
+                     {
+                         "report_date":  "2022-12-31 00:00:00",
+                         "product":  "其他",
+                         "revenue_cny":  51210530000,
+                         "revenue_share_pct":  18.943800,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-12-31 00:00:00",
+                         "product":  "冶炼产铜",
+                         "revenue_cny":  41136450000,
+                         "revenue_share_pct":  15.217200,
+                         "cost_cny":  39952360000,
+                         "gross_profit_cny":  1184090000,
+                         "gross_margin_pct":  2.878400
+                     },
+                     {
+                         "report_date":  "2022-12-31 00:00:00",
+                         "product":  "矿山产铜",
+                         "revenue_cny":  36253700000,
+                         "revenue_share_pct":  13.41100,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-12-31 00:00:00",
+                         "product":  "矿山产金",
+                         "revenue_cny":  22418530000,
+                         "revenue_share_pct":  8.293100,
+                         "cost_cny":  11663640000,
+                         "gross_profit_cny":  10754890000,
+                         "gross_margin_pct":  47.973200
+                     },
+                     {
+                         "report_date":  "2022-12-31 00:00:00",
+                         "product":  "冶炼产锌",
+                         "revenue_cny":  7095170000,
+                         "revenue_share_pct":  2.624600,
+                         "cost_cny":  6742770000,
+                         "gross_profit_cny":  352400000,
+                         "gross_margin_pct":  4.966800
+                     },
+                     {
+                         "report_date":  "2022-12-31 00:00:00",
+                         "product":  "矿山产锌",
+                         "revenue_cny":  6274090000,
+                         "revenue_share_pct":  2.320900,
+                         "cost_cny":  3219470000,
+                         "gross_profit_cny":  3054620000,
+                         "gross_margin_pct":  48.686300
+                     },
+                     {
+                         "report_date":  "2022-12-31 00:00:00",
+                         "product":  "矿山产银",
+                         "revenue_cny":  1231440000,
+                         "revenue_share_pct":  0.455500,
+                         "cost_cny":  659180000,
+                         "gross_profit_cny":  572260000,
+                         "gross_margin_pct":  46.470800
+                     },
+                     {
+                         "report_date":  "2022-12-31 00:00:00",
+                         "product":  "铁精矿(不含非控股企业)",
+                         "revenue_cny":  1215370000,
+                         "revenue_share_pct":  0.449600,
+                         "cost_cny":  390280000,
+                         "gross_profit_cny":  825090000,
+                         "gross_margin_pct":  67.88800
+                     },
+                     {
+                         "report_date":  "2022-12-31 00:00:00",
+                         "product":  "内部抵消数",
+                         "revenue_cny":  -117394510000,
+                         "revenue_share_pct":  -43.426500,
+                         "cost_cny":  -114014650000,
+                         "gross_profit_cny":  -3379860000,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-12-31 00:00:00",
+                         "product":  "其中:铜精矿(不含卡莫阿)",
+                         "revenue_cny":  29357140000,
+                         "revenue_share_pct":  10.859800,
+                         "cost_cny":  11644710000,
+                         "gross_profit_cny":  17712430000,
+                         "gross_margin_pct":  60.334300
+                     },
+                     {
+                         "report_date":  "2022-12-31 00:00:00",
+                         "product":  "其中:金精矿",
+                         "revenue_cny":  11878530000,
+                         "revenue_share_pct":  4.394100,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-12-31 00:00:00",
+                         "product":  "其中:金锭",
+                         "revenue_cny":  10540000000,
+                         "revenue_share_pct":  3.89900,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-12-31 00:00:00",
+                         "product":  "其中:电积铜",
+                         "revenue_cny":  5328340000,
+                         "revenue_share_pct":  1.971100,
+                         "cost_cny":  2297260000,
+                         "gross_profit_cny":  3031080000,
+                         "gross_margin_pct":  56.88600
+                     },
+                     {
+                         "report_date":  "2022-12-31 00:00:00",
+                         "product":  "其中:电解铜",
+                         "revenue_cny":  1568220000,
+                         "revenue_share_pct":  0.580100,
+                         "cost_cny":  729860000,
+                         "gross_profit_cny":  838360000,
+                         "gross_margin_pct":  53.459300
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "其他",
+                         "revenue_cny":  82605440000,
+                         "revenue_share_pct":  62.363700,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "冶炼加工金",
+                         "revenue_cny":  50240490000,
+                         "revenue_share_pct":  37.929500,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "冶炼产铜",
+                         "revenue_cny":  22016190000,
+                         "revenue_share_pct":  16.621300,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "矿山产铜",
+                         "revenue_cny":  19695860000,
+                         "revenue_share_pct":  14.869600,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "矿山产金",
+                         "revenue_cny":  10470800000,
+                         "revenue_share_pct":  7.90500,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "冶炼产锌",
+                         "revenue_cny":  3729500000,
+                         "revenue_share_pct":  2.815600,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "矿山产锌",
+                         "revenue_cny":  3414200000,
+                         "revenue_share_pct":  2.577600,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "铁精矿(不含非控股企业)",
+                         "revenue_cny":  843600000,
+                         "revenue_share_pct":  0.636900,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "矿山产银",
+                         "revenue_cny":  619930000,
+                         "revenue_share_pct":  0.46800,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "内部销售抵消数",
+                         "revenue_cny":  -61178480000,
+                         "revenue_share_pct":  -46.187200,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "其中:贸易收入",
+                         "revenue_cny":  57349000000,
+                         "revenue_share_pct":  43.296100,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "其中:其他产品、中间业务、服务业务等收入",
+                         "revenue_cny":  18321000000,
+                         "revenue_share_pct":  13.831600,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "其中:铜精矿(不含卡莫阿)",
+                         "revenue_cny":  15089310000,
+                         "revenue_share_pct":  11.391800,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "其中:金精矿",
+                         "revenue_cny":  5284060000,
+                         "revenue_share_pct":  3.989200,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "其中:金锭",
+                         "revenue_cny":  5186740000,
+                         "revenue_share_pct":  3.915800,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "其中:电积铜",
+                         "revenue_cny":  3038330000,
+                         "revenue_share_pct":  2.293800,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "其中:黄金制品收入",
+                         "revenue_cny":  2026000000,
+                         "revenue_share_pct":  1.529500,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "其中:电解铜",
+                         "revenue_cny":  1568220000,
+                         "revenue_share_pct":  1.183900,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "其中:冶炼加工银销售收入",
+                         "revenue_cny":  1558000000,
+                         "revenue_share_pct":  1.176200,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "其中:龙净环保销售收入",
+                         "revenue_cny":  1485000000,
+                         "revenue_share_pct":  1.121100,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "其中:铜板带销售收入",
+                         "revenue_cny":  824000000,
+                         "revenue_share_pct":  0.622100,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "其中:铜管销售收入",
+                         "revenue_cny":  425000000,
+                         "revenue_share_pct":  0.320900,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "其中:钼精矿销售收入",
+                         "revenue_cny":  395000000,
+                         "revenue_share_pct":  0.298200,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2022-06-30 00:00:00",
+                         "product":  "其中:铅精矿销售收入",
+                         "revenue_cny":  222000000,
+                         "revenue_share_pct":  0.167600,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2021-12-31 00:00:00",
+                         "product":  "其它",
+                         "revenue_cny":  126783670000,
+                         "revenue_share_pct":  56.322600,
+                         "cost_cny":  122609010000,
+                         "gross_profit_cny":  4174660000,
+                         "gross_margin_pct":  3.292700
+                     },
+                     {
+                         "report_date":  "2021-12-31 00:00:00",
+                         "product":  "冶炼加工及贸易金",
+                         "revenue_cny":  100048340000,
+                         "revenue_share_pct":  44.445700,
+                         "cost_cny":  99926500000,
+                         "gross_profit_cny":  121840000,
+                         "gross_margin_pct":  0.121800
+                     },
+                     {
+                         "report_date":  "2021-12-31 00:00:00",
+                         "product":  "冶炼产铜",
+                         "revenue_cny":  37562320000,
+                         "revenue_share_pct":  16.686800,
+                         "cost_cny":  36523700000,
+                         "gross_profit_cny":  1038620000,
+                         "gross_margin_pct":  2.765100
+                     },
+                     {
+                         "report_date":  "2021-12-31 00:00:00",
+                         "product":  "矿山产铜精矿",
+                         "revenue_cny":  19832030000,
+                         "revenue_share_pct":  8.810200,
+                         "cost_cny":  6528500000,
+                         "gross_profit_cny":  13303530000,
+                         "gross_margin_pct":  67.08100
+                     },
+                     {
+                         "report_date":  "2021-12-31 00:00:00",
+                         "product":  "矿山产金",
+                         "revenue_cny":  15921740000,
+                         "revenue_share_pct":  7.073100,
+                         "cost_cny":  8046640000,
+                         "gross_profit_cny":  7875100000,
+                         "gross_margin_pct":  49.461300
+                     },
+                     {
+                         "report_date":  "2021-12-31 00:00:00",
+                         "product":  "冶炼产锌",
+                         "revenue_cny":  6442050000,
+                         "revenue_share_pct":  2.861800,
+                         "cost_cny":  6154900000,
+                         "gross_profit_cny":  287150000,
+                         "gross_margin_pct":  4.457400
+                     },
+                     {
+                         "report_date":  "2021-12-31 00:00:00",
+                         "product":  "矿山产锌",
+                         "revenue_cny":  5643760000,
+                         "revenue_share_pct":  2.507200,
+                         "cost_cny":  2942120000,
+                         "gross_profit_cny":  2701640000,
+                         "gross_margin_pct":  47.869500
+                     },
+                     {
+                         "report_date":  "2021-12-31 00:00:00",
+                         "product":  "矿山产电积铜",
+                         "revenue_cny":  4916070000,
+                         "revenue_share_pct":  2.183900,
+                         "cost_cny":  1508930000,
+                         "gross_profit_cny":  3407140000,
+                         "gross_margin_pct":  69.306200
+                     },
+                     {
+                         "report_date":  "2021-12-31 00:00:00",
+                         "product":  "矿山产电解铜",
+                         "revenue_cny":  3580430000,
+                         "revenue_share_pct":  1.590600,
+                         "cost_cny":  1581230000,
+                         "gross_profit_cny":  1999200000,
+                         "gross_margin_pct":  55.836900
+                     },
+                     {
+                         "report_date":  "2021-12-31 00:00:00",
+                         "product":  "铁精矿",
+                         "revenue_cny":  2738650000,
+                         "revenue_share_pct":  1.216600,
+                         "cost_cny":  696900000,
+                         "gross_profit_cny":  2041750000,
+                         "gross_margin_pct":  74.553200
+                     },
+                     {
+                         "report_date":  "2021-12-31 00:00:00",
+                         "product":  "矿山产银",
+                         "revenue_cny":  1048990000,
+                         "revenue_share_pct":  0.46600,
+                         "cost_cny":  479400000,
+                         "gross_profit_cny":  569590000,
+                         "gross_margin_pct":  54.298900
+                     },
+                     {
+                         "report_date":  "2021-12-31 00:00:00",
+                         "product":  "内部抵消数",
+                         "revenue_cny":  -99415560000,
+                         "revenue_share_pct":  -44.164600,
+                         "cost_cny":  -96646710000,
+                         "gross_profit_cny":  -2768850000,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2021-06-30 00:00:00",
+                         "product":  "其他",
+                         "revenue_cny":  59450090000,
+                         "revenue_share_pct":  54.112800,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2021-06-30 00:00:00",
+                         "product":  "冶炼加工金",
+                         "revenue_cny":  48210770000,
+                         "revenue_share_pct":  43.882500,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2021-06-30 00:00:00",
+                         "product":  "冶炼产铜",
+                         "revenue_cny":  18514140000,
+                         "revenue_share_pct":  16.85200,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2021-06-30 00:00:00",
+                         "product":  "矿山产铜",
+                         "revenue_cny":  12657610000,
+                         "revenue_share_pct":  11.521200,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2021-06-30 00:00:00",
+                         "product":  "矿山产金",
+                         "revenue_cny":  7480720000,
+                         "revenue_share_pct":  6.809100,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2021-06-30 00:00:00",
+                         "product":  "冶炼产锌",
+                         "revenue_cny":  2708930000,
+                         "revenue_share_pct":  2.465700,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2021-06-30 00:00:00",
+                         "product":  "矿山产锌",
+                         "revenue_cny":  2630930000,
+                         "revenue_share_pct":  2.394700,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2021-06-30 00:00:00",
+                         "product":  "铁精矿(不含非控股企业)",
+                         "revenue_cny":  1398440000,
+                         "revenue_share_pct":  1.272900,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2021-06-30 00:00:00",
+                         "product":  "矿山产银",
+                         "revenue_cny":  586840000,
+                         "revenue_share_pct":  0.534200,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2021-06-30 00:00:00",
+                         "product":  "内部销售抵消数",
+                         "revenue_cny":  -43775110000,
+                         "revenue_share_pct":  -39.84500,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2021-06-30 00:00:00",
+                         "product":  "其中:铜精矿",
+                         "revenue_cny":  8306020000,
+                         "revenue_share_pct":  7.560300,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2021-06-30 00:00:00",
+                         "product":  "其中:金锭",
+                         "revenue_cny":  4820670000,
+                         "revenue_share_pct":  4.387900,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2021-06-30 00:00:00",
+                         "product":  "其中:金精矿",
+                         "revenue_cny":  2660050000,
+                         "revenue_share_pct":  2.421200,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2021-06-30 00:00:00",
+                         "product":  "其中:电积铜",
+                         "revenue_cny":  2589390000,
+                         "revenue_share_pct":  2.356900,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2021-06-30 00:00:00",
+                         "product":  "其中:电解铜",
+                         "revenue_cny":  1762200000,
+                         "revenue_share_pct":  1.60400,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2020-12-31 00:00:00",
+                         "product":  "冶炼加工及贸易金",
+                         "revenue_cny":  106263450000,
+                         "revenue_share_pct":  61.960700,
+                         "cost_cny":  105626020000,
+                         "gross_profit_cny":  637430000,
+                         "gross_margin_pct":  0.599900
+                     },
+                     {
+                         "report_date":  "2020-12-31 00:00:00",
+                         "product":  "其它",
+                         "revenue_cny":  53447370000,
+                         "revenue_share_pct":  31.164400,
+                         "cost_cny":  50803930000,
+                         "gross_profit_cny":  2643440000,
+                         "gross_margin_pct":  4.945900
+                     },
+                     {
+                         "report_date":  "2020-12-31 00:00:00",
+                         "product":  "冶炼产铜",
+                         "revenue_cny":  24774420000,
+                         "revenue_share_pct":  14.445600,
+                         "cost_cny":  23838820000,
+                         "gross_profit_cny":  935600000,
+                         "gross_margin_pct":  3.776500
+                     },
+                     {
+                         "report_date":  "2020-12-31 00:00:00",
+                         "product":  "矿山产金",
+                         "revenue_cny":  13661410000,
+                         "revenue_share_pct":  7.965800,
+                         "cost_cny":  6639660000,
+                         "gross_profit_cny":  7021750000,
+                         "gross_margin_pct":  51.398400
+                     },
+                     {
+                         "report_date":  "2020-12-31 00:00:00",
+                         "product":  "矿山产铜精矿",
+                         "revenue_cny":  11626700000,
+                         "revenue_share_pct":  6.779400,
+                         "cost_cny":  6214540000,
+                         "gross_profit_cny":  5412160000,
+                         "gross_margin_pct":  46.549400
+                     },
+                     {
+                         "report_date":  "2020-12-31 00:00:00",
+                         "product":  "冶炼产锌",
+                         "revenue_cny":  3554410000,
+                         "revenue_share_pct":  2.072500,
+                         "cost_cny":  3196730000,
+                         "gross_profit_cny":  357680000,
+                         "gross_margin_pct":  10.06300
+                     },
+                     {
+                         "report_date":  "2020-12-31 00:00:00",
+                         "product":  "矿山产锌",
+                         "revenue_cny":  3344240000,
+                         "revenue_share_pct":  1.9500,
+                         "cost_cny":  2283670000,
+                         "gross_profit_cny":  1060570000,
+                         "gross_margin_pct":  31.713300
+                     },
+                     {
+                         "report_date":  "2020-12-31 00:00:00",
+                         "product":  "矿山产电积铜",
+                         "revenue_cny":  3165930000,
+                         "revenue_share_pct":  1.84600,
+                         "cost_cny":  1482730000,
+                         "gross_profit_cny":  1683200000,
+                         "gross_margin_pct":  53.166100
+                     },
+                     {
+                         "report_date":  "2020-12-31 00:00:00",
+                         "product":  "矿山产电解铜",
+                         "revenue_cny":  1997630000,
+                         "revenue_share_pct":  1.164800,
+                         "cost_cny":  1344350000,
+                         "gross_profit_cny":  653280000,
+                         "gross_margin_pct":  32.702800
+                     },
+                     {
+                         "report_date":  "2020-12-31 00:00:00",
+                         "product":  "铁精矿",
+                         "revenue_cny":  1901760000,
+                         "revenue_share_pct":  1.108900,
+                         "cost_cny":  533130000,
+                         "gross_profit_cny":  1368630000,
+                         "gross_margin_pct":  71.966500
+                     },
+                     {
+                         "report_date":  "2020-12-31 00:00:00",
+                         "product":  "矿山产银",
+                         "revenue_cny":  905190000,
+                         "revenue_share_pct":  0.527800,
+                         "cost_cny":  414690000,
+                         "gross_profit_cny":  490500000,
+                         "gross_margin_pct":  54.187500
+                     },
+                     {
+                         "report_date":  "2020-12-31 00:00:00",
+                         "product":  "内部抵消数",
+                         "revenue_cny":  -53141170000,
+                         "revenue_share_pct":  -30.985900,
+                         "cost_cny":  -51307410000,
+                         "gross_profit_cny":  -1833760000,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2020-06-30 00:00:00",
+                         "product":  "加工、冶炼及贸易金",
+                         "revenue_cny":  52295315961,
+                         "revenue_share_pct":  62.898600,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2020-06-30 00:00:00",
+                         "product":  "其他",
+                         "revenue_cny":  20466981680,
+                         "revenue_share_pct":  24.616800,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2020-06-30 00:00:00",
+                         "product":  "冶炼铜",
+                         "revenue_cny":  11458104041,
+                         "revenue_share_pct":  13.781300,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2020-06-30 00:00:00",
+                         "product":  "铜精矿",
+                         "revenue_cny":  5265053735,
+                         "revenue_share_pct":  6.332600,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2020-06-30 00:00:00",
+                         "product":  "金锭",
+                         "revenue_cny":  4731246279,
+                         "revenue_share_pct":  5.690500,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2020-06-30 00:00:00",
+                         "product":  "其他精矿",
+                         "revenue_cny":  2645809763,
+                         "revenue_share_pct":  3.182300,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2020-06-30 00:00:00",
+                         "product":  "阴极铜",
+                         "revenue_cny":  2377681926,
+                         "revenue_share_pct":  2.859800,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2020-06-30 00:00:00",
+                         "product":  "金精矿",
+                         "revenue_cny":  1962051000,
+                         "revenue_share_pct":  2.359900,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2020-06-30 00:00:00",
+                         "product":  "锌锭",
+                         "revenue_cny":  1543658774,
+                         "revenue_share_pct":  1.856600,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2020-06-30 00:00:00",
+                         "product":  "抵消",
+                         "revenue_cny":  -19603641045,
+                         "revenue_share_pct":  -23.578400,
+                         "cost_cny":  null,
+                         "gross_profit_cny":  null,
+                         "gross_margin_pct":  null
+                     },
+                     {
+                         "report_date":  "2019-12-31 00:00:00",
+                         "product":  "冶炼加工及贸易金",
+                         "revenue_cny":  80823630000,
+                         "revenue_share_pct":  59.386400,
+                         "cost_cny":  80376190000,
+                         "gross_profit_cny":  447440000,
+                         "gross_margin_pct":  0.553600
+                     },
+                     {
+                         "report_date":  "2019-12-31 00:00:00",
+                         "product":  "其它",
+                         "revenue_cny":  38515980000,
+                         "revenue_share_pct":  28.300200,
+                         "cost_cny":  36180280000,
+                         "gross_profit_cny":  2335700000,
+                         "gross_margin_pct":  6.064200
+                     },
+                     {
+                         "report_date":  "2019-12-31 00:00:00",
+                         "product":  "冶炼产铜",
+                         "revenue_cny":  20898460000,
+                         "revenue_share_pct":  15.355500,
+                         "cost_cny":  20225150000,
+                         "gross_profit_cny":  673310000,
+                         "gross_margin_pct":  3.221800
+                     },
+                     {
+                         "report_date":  "2019-12-31 00:00:00",
+                         "product":  "矿山产金",
+                         "revenue_cny":  11634470000,
+                         "revenue_share_pct":  8.548600,
+                         "cost_cny":  6769390000,
+                         "gross_profit_cny":  4865080000,
+                         "gross_margin_pct":  41.816100
+                     },
+                     {
+                         "report_date":  "2019-12-31 00:00:00",
+                         "product":  "矿山产铜精矿",
+                         "revenue_cny":  9368450000,
+                         "revenue_share_pct":  6.883600,
+                         "cost_cny":  5101970000,
+                         "gross_profit_cny":  4266480000,
+                         "gross_margin_pct":  45.540900
+                     },
+                     {
+                         "report_date":  "2019-12-31 00:00:00",
+                         "product":  "冶炼产锌",
+                         "revenue_cny":  4038710000,
+                         "revenue_share_pct":  2.967500,
+                         "cost_cny":  3669860000,
+                         "gross_profit_cny":  368850000,
+                         "gross_margin_pct":  9.132900
+                     }
+                 ],
+    "announcements":  [
+                          {
+                              "notice_date":  "2026-07-11 00:00:00",
+                              "title":  "紫金矿业:紫金矿业自然相关财务披露工作报告",
+                              "art_code":  "AN202607101826879209",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202607101826879209.html"
+                          },
+                          {
+                              "notice_date":  "2026-07-11 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司第九届董事会临时会议决议公告",
+                              "art_code":  "AN202607101826879019",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202607101826879019.html"
+                          },
+                          {
+                              "notice_date":  "2026-07-11 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司2026年中期利润分配方案公告",
+                              "art_code":  "AN202607101826879020",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202607101826879020.html"
+                          },
+                          {
+                              "notice_date":  "2026-07-10 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司2026年半年度业绩预增公告",
+                              "art_code":  "AN202607091826849528",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202607091826849528.html"
+                          },
+                          {
+                              "notice_date":  "2026-07-03 00:00:00",
+                              "title":  "紫金矿业:紫金矿业H股市场公告",
+                              "art_code":  "AN202607021826665573",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202607021826665573.html"
+                          },
+                          {
+                              "notice_date":  "2026-06-22 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司2025年年度权益分派实施公告",
+                              "art_code":  "AN202606211823708387",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202606211823708387.html"
+                          },
+                          {
+                              "notice_date":  "2026-06-22 00:00:00",
+                              "title":  "紫金矿业:福建至理律师事务所关于紫金矿业集团股份有限公司差异化分红事项的法律意见书",
+                              "art_code":  "AN202606211823708340",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202606211823708340.html"
+                          },
+                          {
+                              "notice_date":  "2026-06-09 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司第九届董事会临时会议决议公告",
+                              "art_code":  "AN202606081823362494",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202606081823362494.html"
+                          },
+                          {
+                              "notice_date":  "2026-06-06 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司第九届董事会临时会议决议公告",
+                              "art_code":  "AN202606051823300180",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202606051823300180.html"
+                          },
+                          {
+                              "notice_date":  "2026-06-06 00:00:00",
+                              "title":  "紫金矿业:福建至理律师事务所关于紫金矿业集团股份有限公司2025年年度股东会的法律意见书",
+                              "art_code":  "AN202606051823300179",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202606051823300179.html"
+                          },
+                          {
+                              "notice_date":  "2026-06-06 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司内幕信息及知情人管理制度",
+                              "art_code":  "AN202606051823300177",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202606051823300177.html"
+                          },
+                          {
+                              "notice_date":  "2026-06-06 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司2025年年度股东会决议公告",
+                              "art_code":  "AN202606051823300176",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202606051823300176.html"
+                          },
+                          {
+                              "notice_date":  "2026-06-06 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司债务融资工具信息披露事务管理制度",
+                              "art_code":  "AN202606051823300178",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202606051823300178.html"
+                          },
+                          {
+                              "notice_date":  "2026-06-03 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司关于调整2025年年度股东会现场会议召开地点的公告",
+                              "art_code":  "AN202606021823167522",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202606021823167522.html"
+                          },
+                          {
+                              "notice_date":  "2026-05-30 00:00:00",
+                              "title":  "紫金矿业:紫金矿业H股市场公告",
+                              "art_code":  "AN202605291823022013",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202605291823022013.html"
+                          },
+                          {
+                              "notice_date":  "2026-05-27 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司2025年年度股东会会议材料",
+                              "art_code":  "AN202605261822883864",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202605261822883864.html"
+                          },
+                          {
+                              "notice_date":  "2026-05-16 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司关于召开2025年年度股东会的通知",
+                              "art_code":  "AN202605151822348258",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202605151822348258.html"
+                          },
+                          {
+                              "notice_date":  "2026-05-09 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司第九届董事会临时会议决议公告",
+                              "art_code":  "AN202605081822078411",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202605081822078411.html"
+                          },
+                          {
+                              "notice_date":  "2026-05-09 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司九届二次职工(会员)代表大会决议公告",
+                              "art_code":  "AN202605081822078409",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202605081822078409.html"
+                          },
+                          {
+                              "notice_date":  "2026-05-09 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司董事会秘书管理制度",
+                              "art_code":  "AN202605081822078406",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202605081822078406.html"
+                          },
+                          {
+                              "notice_date":  "2026-05-09 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司董事会提名与薪酬委员会关于公司2026年员工持股计划相关事项的核查意见",
+                              "art_code":  "AN202605081822078403",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202605081822078403.html"
+                          },
+                          {
+                              "notice_date":  "2026-05-09 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司2026年员工持股计划(草案)",
+                              "art_code":  "AN202605081822078410",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202605081822078410.html"
+                          },
+                          {
+                              "notice_date":  "2026-05-09 00:00:00",
+                              "title":  "紫金矿业:福建至理律师事务所关于紫金矿业集团股份有限公司2026年员工持股计划法律意见书",
+                              "art_code":  "AN202605081822078407",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202605081822078407.html"
+                          },
+                          {
+                              "notice_date":  "2026-05-09 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司2026年员工持股计划(草案)摘要",
+                              "art_code":  "AN202605081822078404",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202605081822078404.html"
+                          },
+                          {
+                              "notice_date":  "2026-05-09 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司2026年员工持股计划管理办法",
+                              "art_code":  "AN202605081822078402",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202605081822078402.html"
+                          },
+                          {
+                              "notice_date":  "2026-05-01 00:00:00",
+                              "title":  "紫金矿业:紫金矿业H股市场公告",
+                              "art_code":  "AN202604301821846367",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202604301821846367.html"
+                          },
+                          {
+                              "notice_date":  "2026-04-28 00:00:00",
+                              "title":  "紫金矿业:紫金矿业H股市场公告",
+                              "art_code":  "AN202604271821611503",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202604271821611503.html"
+                          },
+                          {
+                              "notice_date":  "2026-04-22 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司总裁工作细则",
+                              "art_code":  "AN202604211821393157",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202604211821393157.html"
+                          },
+                          {
+                              "notice_date":  "2026-04-22 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司未来三年(2026-2028年度)股东分红回报规划",
+                              "art_code":  "AN202604211821393156",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202604211821393156.html"
+                          },
+                          {
+                              "notice_date":  "2026-04-22 00:00:00",
+                              "title":  "紫金矿业:紫金矿业集团股份有限公司投资者关系管理制度",
+                              "art_code":  "AN202604211821393155",
+                              "detail_url":  "https://data.eastmoney.com/notices/detail/601899/AN202604211821393155.html"
+                          }
+                      ]
+}

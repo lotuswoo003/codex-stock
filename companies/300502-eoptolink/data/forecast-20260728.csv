@@ -1,0 +1,5 @@
+scenario,layer,fy2026_revenue_cny_bn,fy2026_parent_profit_cny_bn,normalized_2027_parent_profit_cny_bn,normalized_gross_margin_pct,working_capital_condition,confidence,notes
+stress,pressure_test,43,11,11,40,customer cuts and inventory impairment,low,multiple adverse extremes; not a probability interval
+downside,subjective_range,50,13.5,13.5,43,price cuts and slower 1.6T ramp,medium_low,H2 growth slows materially
+base,authorized_estimate,59,16,18,47,inventory growth normalizes after supply lock-in,medium_low,H1 midpoint plus faster H2 delivery; revenue is researcher estimate
+strong,subjective_range,69,18.5,22.5,49,1.6T and silicon photonics ramp with stable pricing,low,requires order visibility to convert without margin compression

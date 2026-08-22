@@ -1,0 +1,6 @@
+date,event,amount_or_shares,recognized_state,cash_or_equity_effect,valuation_treatment
+2026-04-30,H-share placement,62.385 million H shares at HKD628.20,completed,increased share premium by CNY34.180bn,use price-date total shares; cash remains within operating balance sheet
+2026-04-07,prior A-share repurchase completed,15.991 million shares; CNY4.386bn,completed as treasury shares,cash outflow; shares intended for incentives,do not assume cancellation
+2026-07-24,new A-share repurchase plan,CNY20-40bn,announced; intended cancellation,future cash outflow and possible share reduction,exclude unexecuted accretion from base; monitor execution
+2026-07-24,2026 interim dividend,CNY6.493bn; CNY14.11 per 10 distributable shares,board proposal,expected cash outflow,reduce future equity/FCF when paid
+2026-06-30,warranty and sales rebate provisions,CNY98.607bn,recognized liability,non-cash estimate until claims/rebates settled,do not add customer advances or cash without provision constraint

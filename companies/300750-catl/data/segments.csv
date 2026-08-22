@@ -1,0 +1,7 @@
+period,segment,revenue_cny_bn,cost_cny_bn,gross_profit_cny_bn,gross_margin_pct,revenue_yoy_pct,margin_yoy_ppt,status,source
+2025A,power_battery_system,316.506,241.064,75.442,23.84,,,reported,2025 annual report
+2025A,energy_storage_system,62.440,45.764,16.676,26.71,,,reported,2025 annual report
+2026H1,power_battery_system,192.125,152.492,39.633,20.63,46.02,-1.78,reported,2026H1 report
+2026H1,energy_storage_system,53.261,40.501,12.760,23.96,87.54,-1.56,reported,2026H1 report
+2026H1,materials_recycling_and_minerals,18.811,13.724,5.087,27.04,67.23,5.81,reported,2026H1 report
+2026H1,overseas,87.129,61.018,26.111,29.97,42.35,0.95,reported,2026H1 report

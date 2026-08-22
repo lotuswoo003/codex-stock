@@ -1,0 +1,9 @@
+period,report_status,revenue_cny_bn,parent_net_profit_cny_bn,deducted_parent_profit_cny_bn,operating_cash_flow_cny_bn,gross_margin_pct,parent_equity_cny_bn,total_shares_bn,source
+2021A,reported,34.493,3.237,3.490,11.296,35.67,9.357,2.249004399,Eastmoney structured extract/statutory annual data
+2022A,reported,42.704,7.578,7.777,14.061,31.30,16.030,2.249004399,Eastmoney structured extract/statutory annual data
+2023A,reported,37.625,5.905,5.820,11.190,26.36,19.823,2.249004399,Eastmoney structured extract/statutory annual data
+2024A,reported,38.373,4.307,4.114,7.719,21.23,21.678,2.249004399,Eastmoney structured extract/statutory annual data
+2025A,reported,41.241,4.005,4.075,8.743,23.36,24.567,2.249004399,2025 annual report
+2025H1,reported,20.428,1.904,2.010,4.437,19.94,22.345,2.249004399,2026H1 comparative table
+2026Q1,reported,12.409,2.290,2.272,4.039,33.48,26.895,2.249004399,2026Q1 report
+2026H1,reported,24.791,4.781,4.785,7.200,36.17,27.679,2.249004399,2026H1 report

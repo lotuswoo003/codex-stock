@@ -1,0 +1,5 @@
+scenario,normalized_parent_profit_cny_bn,pe_multiple,pe_equity_value_cny_bn,pe_value_per_share_cny,fcf_cny_bn,fcf_multiple,fcf_value_per_share_cny,selected_value_per_share_cny
+stress,70,16,1120,242.08,45,24,233.43,240
+downside,82,18,1476,319.02,58,25,313.39,320
+base,100,21.5,2150,464.70,76,28.0,459.91,460
+strong,118,24,2832,612.11,92,30,596.54,610

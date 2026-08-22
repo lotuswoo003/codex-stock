@@ -1,0 +1,7 @@
+period,segment,revenue_cny_bn,cost_cny_bn,gross_profit_cny_bn,gross_margin_pct,volume,volume_unit,status,source
+2025A,electrolytic_aluminium,28.979,20.268,8.711,30.06,,,reported,2025 annual report
+2025A,coal,5.596,5.170,0.426,7.61,,,reported,2025 annual report
+2026H1,electrolytic_aluminium,17.051,9.321,7.730,45.33,,,reported,2026H1 report
+2026H1,coal,3.130,2.389,0.741,23.68,3.6448,million tonnes sold,reported,2026H1 report
+2026H1,aluminium_foil,1.852,,,,0.0585,million tonnes sold,reported,2026H1 report
+2026H1,foil_stock,1.806,,,,,,reported,2026H1 report

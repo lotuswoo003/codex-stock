@@ -86,3 +86,7 @@
 - `data/stock_top10_v3_dual_channel_ranking_pre_trade.csv`：40家公司双通道完整排名。
 - `data/stock_top10_v3_frozen_pre_trade.csv`：最终十强。
 - `data/stock_selection_v3_freeze_manifest.txt`：信息边界、协议和SHA-256。
+
+## 8. 短期跟踪
+
+截至2026-07-30的四交易日表现见[两批10只股票四交易日比较](two-top10-four-day-comparison-20260730.md)。该记录只追加后续评价，不修改7月24日冻结名单和原始评分。

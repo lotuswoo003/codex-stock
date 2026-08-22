@@ -1,0 +1,3 @@
+date,information_set,raw_close_cny,total_shares_bn,market_cap_cny_bn,parent_profit_cny_bn,recomputed_pe,source
+2023-03-03,2022_annual_report_publication,117.31,0.892411690,104.692,4.000462,26.17,Eastmoney_raw_kline_and_2022_annual_report
+2026-07-31,latest_price_after_2026H1_guidance,52.59,0.981318518,51.608,1.053662,48.98,Eastmoney_raw_kline_and_H1_guidance_midpoint_TTM

@@ -1,0 +1,5 @@
+scenario,layer,fy2026_parent_profit_cny_bn,normalized_parent_profit_cny_bn,normalized_aluminium_margin_pct,coal_profit_condition,minority_drag_cny_bn,confidence,notes
+stress,pressure_test,7.0,4.5,20,coal margin returns near 2025 trough,2.0,low,multiple adverse extremes; not a probability interval
+downside,subjective_range,8.0,5.8,25,coal margin below H1,2.2,medium_low,aluminium spread and coal price both normalize quickly
+base,authorized_estimate,9.2,7.6,31,coal retains mid-cycle margin,2.4,medium_low,H2 profit below H1 despite full production
+strong,subjective_range,10.2,9.0,37,coal remains tight,2.6,low,H1 aluminium spread persists longer and costs remain benign

@@ -1,0 +1,10 @@
+year,scenario,separator_volume_bn_sqm,separator_realized_price_cny_sqm,separator_unit_gp_cny_sqm,separator_revenue_cny_bn,separator_gp_cny_bn,other_revenue_cny_bn,other_gp_cny_bn,total_revenue_cny_bn,below_gp_net_drag_cny_bn,parent_profit_cny_bn,eps_cny,confidence,key_driver
+2026,stress,14.5,0.88,0.16,12.76,2.32,1.40,0.42,14.16,2.24,0.50,0.51,low,H2_returns_to_loss_after_H1_due_to_price_and_overseas_drag
+2026,downside,15.0,0.90,0.22,13.50,3.30,1.50,0.48,15.00,2.38,1.40,1.43,medium_low,price_stable_but_unit_cost_and_overseas_drag_limit_recovery
+2026,base,15.5,0.94,0.27,14.57,4.185,1.60,0.55,16.17,2.45,2.285,2.33,medium_low,H1_inflection_persists_with_high_utilization_and_gradual_price_recovery
+2026,strong,16.5,1.00,0.33,16.50,5.445,1.70,0.60,18.20,2.65,3.395,3.46,low,tight_supply_price_mix_and_overseas_ramp_all_improve
+2027,stress,14.5,0.86,0.14,12.47,2.03,1.40,0.40,13.87,2.30,0.13,0.13,low,new_supply_and_impairment_reverse_recovery
+2027,downside,15.5,0.89,0.20,13.795,3.10,1.50,0.50,15.295,2.40,1.20,1.22,medium_low,volume_grows_but_price_and_unit_gp_fade
+2027,base,17.5,0.98,0.30,17.15,5.25,1.65,0.60,18.80,2.60,3.25,3.31,medium_low,demand_growth_and_supply_discipline_support_normalized_spread
+2027,strong,19.0,1.08,0.38,20.52,7.22,1.80,0.70,22.32,2.90,5.02,5.12,low,price_recovery_high_value_mix_and_overseas_profit
+normalized,base,17.0,0.95,0.28,16.15,4.76,1.60,0.57,17.75,2.50,2.83,2.88,medium_low,representative_volume_and_unit_economics_below_prior_peak

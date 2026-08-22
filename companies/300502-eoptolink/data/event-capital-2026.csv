@@ -1,0 +1,4 @@
+date,event,amount_or_shares,recognized_state,cash_or_equity_effect,valuation_treatment
+2026-04-24,2025 profit distribution and capital reserve transfer,10-for-4 transfer based on 994.009m shares,approved and subsequently implemented,total shares mechanically increased,use 2026-07-28 price-date shares 1.394257bn
+2026-06-11,H-share listing preparation,no disclosed issue size,planning stage; audit firm appointed,no completed financing,exclude proceeds and dilution until issuance terms are disclosed
+2026-07-28,price-date share count,1.394256684bn,market quote denominator,none,use for all per-share values instead of Q1 0.995898bn supplier/report denominator

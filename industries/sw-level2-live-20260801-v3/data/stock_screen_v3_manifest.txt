@@ -1,0 +1,9 @@
+information_cutoff=2026-08-01
+market_cutoff=2026-07-31
+execution_price_rule=2026-08-03_open_or_first_tradable_price
+screen_count=572
+screen_sha256=1ed1b2bba504528851f822305312731100601fda2ed3e63d5f813fea6aa2f3a7
+review_union_count=92
+review_union_sha256=8680aaad56f9a5caf716645abf5afcde4598282b11e36b1035796f86d852378f
+contains_post_cutoff_returns=false
+uses_concept_boards=false

@@ -1,0 +1,5 @@
+scenario,2026_parent_profit_cny_bn,normalized_parent_profit_cny_bn,key_driver,confidence
+stress,10.0,5.5,"aluminum falls while alumina and power costs rise",low
+downside,12.0,7.5,"H2 spread mean-reverts toward 2024-2025",medium-low
+base,14.5,10.0,"H1 midpoint; H2 spread moderates and output stays stable",medium-low
+strong,17.0,14.0,"high aluminum spread persists with stable hydropower and full output",low

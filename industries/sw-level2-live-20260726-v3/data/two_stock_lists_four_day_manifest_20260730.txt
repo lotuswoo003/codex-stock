@@ -1,0 +1,10 @@
+base_date=2026-07-24
+evaluation_dates=2026-07-27,2026-07-28,2026-07-29,2026-07-30
+price_source=AkShare stock_zh_a_daily / Sina
+adjustment=qfq
+portfolio_rule=equal_capital_at_2026-07-24_close_buy_and_hold
+old_list=industries/sw-level2-20260724/data/stock_priority_manual.csv
+new_list=industries/sw-level2-live-20260726-v3/data/stock_top10_v3_frozen_pre_trade.csv
+raw_sha256=6c766f4e7cffb6e1b1ab45af1c8e483bf40dcc32e7b6900aaebb976e340a3eed
+performance_sha256=a07e9ad38f3caf013c57451b2cb7d37a662959965f62b01ebed67eb2e410bf8f
+summary_sha256=1500481d203bf5ff1a5123d0e4b8f6ca68ab5e9ea786bf3a2d1ddf6fc273d96b

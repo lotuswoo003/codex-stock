@@ -1,0 +1,9 @@
+period,report_status,revenue_cny_bn,parent_profit_low_cny_bn,parent_profit_high_cny_bn,deducted_profit_low_cny_bn,deducted_profit_high_cny_bn,operating_cash_flow_cny_bn,gross_margin_pct,parent_equity_cny_bn,report_period_shares_bn,source
+2021A,reported,2.908,0.662,0.662,0.598,0.598,0.219,32.17,,,Eastmoney structured extract/statutory annual data; historical equity denominator not retained
+2022A,reported,3.311,0.904,0.904,0.784,0.784,0.831,36.66,,,Eastmoney structured extract/statutory annual data; historical equity denominator not retained
+2023A,reported,3.098,0.688,0.688,0.678,0.678,1.246,30.99,,,Eastmoney structured extract/statutory annual data; historical equity denominator not retained
+2024A,reported,8.647,2.838,2.838,2.830,2.830,0.641,44.72,8.328,0.708806652,2025 annual report comparative balance sheet
+2025A,reported,24.842,9.532,9.532,9.507,9.507,7.701,47.81,17.923,0.994009312,2025 annual report
+2025H1,reported,10.437,3.942,3.942,3.934,3.934,0.953,47.43,12.138,0.994009312,2026H1 guidance comparative data
+2026Q1,reported,8.338,2.780,2.780,2.768,2.768,0.684,49.16,20.379,0.994009312,2026Q1 report
+2026H1,guidance,,7.000,8.000,6.981,7.981,,,,,2026H1 earnings guidance; unaudited

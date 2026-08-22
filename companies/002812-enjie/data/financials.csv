@@ -1,0 +1,11 @@
+period,report_type,revenue_cny_bn,parent_net_profit_cny_bn,deducted_net_profit_cny_bn,operating_cash_flow_cny_bn,gross_margin_pct,total_shares_bn,source
+2021-12-31,annual,7.9824,2.7176,2.5671,1.4186,49.8646,0.981319,Eastmoney_crosscheck
+2022-12-31,annual,12.5909,4.0005,3.8398,0.5036,47.8343,0.981319,Eastmoney_crosscheck
+2023-12-31,annual,12.0422,2.5267,2.4613,2.6675,37.4267,0.981319,Eastmoney_crosscheck
+2024-12-31,annual,10.1637,-0.5563,-0.6133,1.1582,11.0680,0.981319,2025_annual_report
+2025-03-31,Q1,2.7286,0.0260,0.0292,0.1243,17.1405,0.981319,Eastmoney_crosscheck
+2025-06-30,H1,5.7629,-0.0931,-0.0945,0.2103,15.5340,0.981319,Eastmoney_crosscheck
+2025-09-30,Q3_YTD,9.5433,-0.0863,-0.0844,0.8773,15.8989,0.981319,Eastmoney_crosscheck
+2025-12-31,annual,13.6327,0.1425,0.1108,1.1436,18.7723,0.981319,2025_annual_report
+2026-03-31,Q1,3.9077,0.2603,0.2610,0.2067,28.0919,0.981319,2026Q1_report
+2026-06-30,H1_guidance_midpoint,,0.8180,0.8460,,,,2026H1_guidance

@@ -1,0 +1,4 @@
+interface:
+  display_name: "A-Share Fundamental Analysis"
+  short_description: "Evidence-first A-share forecasting and valuation workflow"
+  default_prompt: "Use $analyze-a-share-stocks to identify data gaps, forecast earnings, and value an A-share company."

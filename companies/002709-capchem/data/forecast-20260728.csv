@@ -1,0 +1,5 @@
+scenario,2026_parent_profit_cny_bn,normalized_parent_profit_cny_bn,key_driver,confidence
+stress,3.5,2.0,"LiPF6 spread contracts and utilization falls after new supply",low
+downside,4.5,2.8,"Q2 spread pressure persists despite volume growth",medium-low
+base,5.5,4.2,"H1 midpoint; H2 profit moderates while volume and utilization remain high",medium-low
+strong,6.8,6.0,"storage demand, high utilization and favorable LiPF6 spread persist",low

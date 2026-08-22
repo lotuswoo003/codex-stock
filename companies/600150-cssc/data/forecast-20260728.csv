@@ -1,0 +1,5 @@
+scenario,2026_parent_profit_cny_bn,normalized_parent_profit_cny_bn,key_driver,confidence
+stress,14.0,13.0,"delivery delays, margin reverses toward older low-profit orders",low
+downside,16.0,16.0,"H1 guidance achieved near low end; H2 margin moderates",medium-low
+base,19.5,21.0,"H1 midpoint; high-value order delivery and efficiency persist into 2027",medium-low
+strong,22.5,25.0,"high-end vessel mix, delivery cadence and margin all exceed base",low
